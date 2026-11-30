@@ -300,7 +300,7 @@
       "id": "20261117-pt-bilhetes-para-os-acores-a-venda-online",
       "status": "on_sale",
       "subcategory": "FC Porto",
-      "title": "FC Porto - Notícias - Bilhetes para os Açores à venda online — Jogo não contabilizado na assiduidade (5 de dezembro, 18h00)",
+      "title": "FC Porto - Notícias - Bilhetes para os Açores à venda online — Jogo entre Santa Clara e FC Porto não será contabilizado na assiduidade (5 de dezembro, 18h00)",
       "url": "https://www.fcporto.pt/pt/noticias/20261117-pt-bilhetes-para-os-acores-a-venda-online"
     },
     "20261117-pt-informacao-sobre-os-bilhetes-para-o-abc-braga-fc-porto": {
@@ -382,6 +382,22 @@
       "subcategory": "FC Porto",
       "title": "FC Porto - Notícias - FC Porto-SK Slavia Praha: novos bilhetes disponíveis este domingo — Segunda fase da venda arranca às 16h00",
       "url": "https://www.fcporto.pt/pt/noticias/20261128-pt-fc-porto-sk-slavia-praha-novos-bilhetes-disponiveis-este-domingo"
+    },
+    "20261130-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-b-academica": {
+      "excluded": true,
+      "id": "20261130-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-b-academica",
+      "status": "on_sale",
+      "subcategory": "FC Porto B",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto B-Académica — 13.ª jornada da Segunda Liga arranca às 11h00 de sábado no Olival",
+      "url": "https://www.fcporto.pt/pt/noticias/20261130-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-b-academica"
+    },
+    "20261130-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-riba-d-ave-hc": {
+      "excluded": true,
+      "id": "20261130-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-riba-d-ave-hc",
+      "status": "on_sale",
+      "subcategory": "Hóquei em Patins",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto-Riba d’Ave HC — 6.ª jornada do Nacional de hóquei está agendada para sábado às 20h30 no Dragão Arena",
+      "url": "https://www.fcporto.pt/pt/noticias/20261130-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-riba-d-ave-hc"
     }
   },
   "press": {
@@ -1092,6 +1108,13 @@
       "source": "fpb.pt",
       "title": "Bilhetes para as Supertaças já estão à venda - fpb.pt"
     },
+    "84857bb34f89efb2": {
+      "id": "84857bb34f89efb2",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTItUjB3RzZjVUlmSnpFUG1tWHBJN2lXNlNEN3VUalZQbnEwbWpPY09JTHZ3dXFpWVhQa3F6ZjdYLVA5ZmlKTlhCalcxeTl3dGpxRFp5UVZtTVhteGVOaW8wcFJaaWF1UU93X1I2TzAxTEZCN0YzZkpIWDV6QjdsQlhhczZsNnUwTG0yNkhOMGJzNG0tVGJlQnFTNWJzTE5xSmtqaDBn?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 03:07:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informação sobre os bilhetes para o FC Porto B-Académica - FC Porto"
+    },
     "8517e9d0e2e9b6a7": {
       "id": "8517e9d0e2e9b6a7",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWkl3UHJUaVV2YWVwZG14NjZIUmcwNXJGelhieW00WEZSdmRqUTl1Q2Q3Yk9OTTZuXzRzeGdSR0w4TElMMi1nVW5jNnFyN2V1SnVQaW5IMEdrUHFzdjgxbUFtOHIyX0xEUTFON09SbTJpMlA0YTFLMzVIb1FYU2UzU1pyajJtajBQOFhVMGw3NmxqYngxbDBwT2JMVDlrSFFDSVJGYUV6bW5kSkNvcHdQMG4tcXAwa2dCNDRzc1JobjJtWVNkeDJTcDg5ajROVDF0dWZqb0ZDbkFlMndwN2FuOVZmN0xKWFU?oc=5",
@@ -1133,6 +1156,13 @@
       "pubDate": "Fri, 30 Oct 2026 17:10:27 GMT",
       "source": "FPF",
       "title": "Jogo de Braga esgotado na bilheteira FPF - FPF"
+    },
+    "8c15517fd3c4e287": {
+      "id": "8c15517fd3c4e287",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUFF0WThUOEdSQ0NXT3lFSzFuN0xYUmF3QmdZbzNXYWhFNWZhbE5ZeUNOUjlIZEsxeHViQkFtdmR6VEc3NlkySG0ycFcyS2dNQ0xYWFVmbE4tRUFUOFgxaHNILWhBa0ttMGQtdGp4ajJSdzlpN05DVnBNRU95VHg0UEpjang3WE42WEZYZ1BsRnF6UUF5VURjVklPQ2hCZVBpVXV0SFNlc05rWTJHM1ZNeFZxT2laS19qT0lTMnJMX0IxZkpwMWFFdEdGRUhDdFZHY19IUGlxZjc0SHF0YjNvYlFfSE9DQ2tyeXRxR0R4dmvSAesBQVVfeXFMTUtPNnBjZUpJdGhaYlNRMUFXMlNWXzUxc3dMNWFpbHFiNGxnMTRaeV9qcVBGRHhnZGhvcEJtenV1eTdST3ZKQWpVY1hMd2poVDM4Wjg1d0VDa1pTZTVwOWZDZzBHcjhEbThpVXVsdVNSdUFWVUZXbUYxUHFMYzl4UGdGVUZGWElHNXFQUUFoYU95aHpFa3Q3VldsTEwwR1gtX250enFXZmFMUE90aUVydGY3N3BhSm5iNm9uN29iZ2lFSjlmZDVVWFZESk1wVmNjWUNPaUszSzFQRV9INERGaElNWkV5T0FiWGtETQ?oc=5",
+      "pubDate": "Tue, 24 Nov 2026 18:16:56 GMT",
+      "source": "Record",
+      "title": "PORTUGAL X ISLÂNDIA: APP CARTÃO CONTINENTE JÁ TEM À VENDA BILHETES PARA APOIAR A SELEÇÃO NACIONAL FEMININA - Record"
     },
     "922a103b1f735579": {
       "id": "922a103b1f735579",
@@ -1448,6 +1478,13 @@
       "pubDate": "Fri, 27 Nov 2026 23:10:27 GMT",
       "source": "Sporting CP",
       "title": "Bilhetes para a recepção ao FC Porto - Sporting CP"
+    },
+    "e407394f77e88aea": {
+      "id": "e407394f77e88aea",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRW1BbkRDVHBKRFM4eVlJNjltMzg1MzF0NWdYa1h2TXd2UnJka1lmRnJOMVBMVkJFWGJreFZ6bGszZ3VjeExyMHl3YlFHSXN3aDJZeDFVZ2U4c0Y0LUNMR0cxWi0xdUppRzRVU0d3X0RoWDhDQzF3bS1RdnRZajFMVENXTk1yd2psaDZVMmozODZ0WjNrQzBIYUViM2lNbmFwbFV3YUlXRVg?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 03:56:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informação sobre os bilhetes para o FC Porto-Riba d’Ave HC - FC Porto"
     },
     "e4b4593f6c8e9286": {
       "id": "e4b4593f6c8e9286",

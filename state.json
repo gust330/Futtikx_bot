@@ -398,6 +398,30 @@
       "subcategory": "Hóquei em Patins",
       "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto-Riba d’Ave HC — 6.ª jornada do Nacional de hóquei está agendada para sábado às 20h30 no Dragão Arena",
       "url": "https://www.fcporto.pt/pt/noticias/20261130-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-riba-d-ave-hc"
+    },
+    "20261202-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-ca-mogadouro": {
+      "excluded": true,
+      "id": "20261202-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-ca-mogadouro",
+      "status": "on_sale",
+      "subcategory": "Futsal",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto-CA Mogadouro — 12.ª jornada da Terceira Divisão de futsal disputa-se terça-feira às 15h00 no Dragão Arena",
+      "url": "https://www.fcporto.pt/pt/noticias/20261202-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-ca-mogadouro"
+    },
+    "20261202-pt-informacao-sobre-os-bilhetes-para-o-sporting-fc-porto": {
+      "excluded": true,
+      "id": "20261202-pt-informacao-sobre-os-bilhetes-para-o-sporting-fc-porto",
+      "status": "on_sale",
+      "subcategory": "Basquetebol",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o Sporting-FC Porto — 9.ª jornada da Liga de basquetebol joga-se sábado às 15h00 no Pavilhão João Rocha",
+      "url": "https://www.fcporto.pt/pt/noticias/20261202-pt-informacao-sobre-os-bilhetes-para-o-sporting-fc-porto"
+    },
+    "20261203-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-vitoria-sc": {
+      "excluded": true,
+      "id": "20261203-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-vitoria-sc",
+      "status": "on_sale",
+      "subcategory": "Voleibol",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto-Vitória SC — Duelo da 11.ª jornada da Liga de voleibol feminino joga-se terça-feira no Dragão Arena (18h30)",
+      "url": "https://www.fcporto.pt/pt/noticias/20261203-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-vitoria-sc"
     }
   },
   "press": {
@@ -1185,6 +1209,13 @@
       "source": "FC Porto",
       "title": "Notícias - Bilhetes à venda para o FC Porto-Sporting - FC Porto"
     },
+    "9578a49c9d284ae5": {
+      "id": "9578a49c9d284ae5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3hvMGxjNnE2eDBSUDZGNTM0b2lka3BLZkF3VVRrYjZSS2NORnBhZkV5d0thcWEtUVdwOGkweTJRZTZIYkhjRFFyS0x5MlpkT2pnQjJWUGQ1V1FSY2RyTGNJZ0Nuak42YU5MYUFrMWk2WlBUUXlWeHdLeU94dzdZMm5wRWRuX0twSVdxZjZaOV9FX3VqSFlTRmFSQ3BWZmhKTXFhaQ?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 01:56:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informação sobre os bilhetes para o FC Porto-Vitória SC - FC Porto"
+    },
     "96aa7a1b6f9b62a4": {
       "id": "96aa7a1b6f9b62a4",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenp2eFd6OEtWWDdlQ3o1ZjdoR1VMQS1NUUdVUFI2eTBjRXlXSVNkMnNNMjBfWjJjVXNYYkNNR3NYeGlQem96U3dDbFdnMUVyQlZ4eGJncWFXZHlwTXRRWVYxbjZFckZFblEzTE5JUkFXZ2xsWXlyLWxLLVRQaVVZSzFyR1E2T0lDTFQ4U2JTVUN0U0xPdEtFNmdnZ3c5S3NXdkdiVVZ3MUJtc0NLQ09XZDBVeXgxaHR4cmlR?oc=5",
@@ -1219,6 +1250,13 @@
       "pubDate": "Tue, 17 Nov 2026 01:48:00 GMT",
       "source": "FC Porto",
       "title": "Notícias - Informação sobre os bilhetes para o ABC Braga-FC Porto - FC Porto"
+    },
+    "998fac813b6d0f64": {
+      "id": "998fac813b6d0f64",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWWhsWF9HRlN1UVJLRnlna0MxeFVsbjR5N2VpTVlCS0N2cnhuUmxoWi1zY1JmM0RDVGlLUVVRUEVZeUIyNHNnNkViT2k1bTQ1RnZZUXMyQzZ1RUMxR2hmWlJuYzRSRy1yczEwOE9IaDB6bFF4cmlaWVc0dlBzWWNiTkhRZ2kxYWpZQlZQTEljckdNOWY2UEhnMjB2WWhmVE5GZDJreUE5SWpDZXdFY0VxTHhVcXZYdDRtRW5HdFZFU0luQQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 16:56:05 GMT",
+      "source": "Sou Portista",
+      "title": "Bilhetes à venda para a receção do FC Porto ao CA Mogadouro em futsal - Sou Portista"
     },
     "9ce3816766f76e25": {
       "id": "9ce3816766f76e25",
@@ -1324,6 +1362,13 @@
       "pubDate": "Tue, 17 Nov 2026 16:46:48 GMT",
       "source": "progressodeparedes.com.pt",
       "title": "União de Paredes esgota os 3.300 bilhetes para o setor visitante no Dragão - progressodeparedes.com.pt"
+    },
+    "bec31d8b3543699c": {
+      "id": "bec31d8b3543699c",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTTVURG5MSVczRWgyS1Q3aFdmUGlsZUNteUhWVnl3dzM2azZXTFNNamxtVV94b0RJTnA2Y2Z4UV80d1pKNmFHYUFJRUF2UFRPVi1lem9jdkZpVGJkSzQ1bjVRbXdkcnR5MlF0VGFCTmV0Ym9aMURSbWJfeG1zZ0lSZDJaRkl0clhDS3kzTWtydlJCUXpRM1ZSR01tUE54eEVHZGxPNnVRRQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 06:33:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informação sobre os bilhetes para o FC Porto-CA Mogadouro - FC Porto"
     },
     "c130c9caa37cda9b": {
       "id": "c130c9caa37cda9b",

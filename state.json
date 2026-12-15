@@ -486,6 +486,22 @@
       "subcategory": "FC Porto",
       "title": "FC Porto - Notícias - Bilhetes para Leiria à venda online — A partir das 10h00 deste domingo",
       "url": "https://www.fcporto.pt/pt/noticias/20261212-pt-bilhetes-para-leiria-a-venda-online"
+    },
+    "20261214-pt-informacao-sobre-os-bilhetes-para-o-neuchatel-uc-fc-porto": {
+      "excluded": true,
+      "id": "20261214-pt-informacao-sobre-os-bilhetes-para-o-neuchatel-uc-fc-porto",
+      "status": "on_sale",
+      "subcategory": "Voleibol",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o Neuchatel UC-FC Porto — 1.ª mão dos oitavos de final da Taça CEV de voleibol joga-se quarta-feira às 19h00 na Suíça",
+      "url": "https://www.fcporto.pt/pt/noticias/20261214-pt-informacao-sobre-os-bilhetes-para-o-neuchatel-uc-fc-porto"
+    },
+    "20261214-pt-nova-tranche-de-bilhetes-para-leiria": {
+      "excluded": false,
+      "id": "20261214-pt-nova-tranche-de-bilhetes-para-leiria",
+      "status": "on_sale",
+      "subcategory": "FC Porto",
+      "title": "FC Porto - Notícias - Nova tranche de bilhetes para Leiria — Disponíveis a partir das 15h00 desta segunda-feira",
+      "url": "https://www.fcporto.pt/pt/noticias/20261214-pt-nova-tranche-de-bilhetes-para-leiria"
     }
   },
   "press": {
@@ -656,6 +672,13 @@
       "pubDate": "Tue, 10 Nov 2026 02:22:00 GMT",
       "source": "Sport TV",
       "title": "Já há data de venda de bilhetes para o FC Porto x Sporting - Sport TV"
+    },
+    "1d60995869b37769": {
+      "id": "1d60995869b37769",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSlo4a1c5ZEE2VnBVUlI3TFNQVW9OSW5jSFRxdVZrODFGM2NHelJ6WUJQTEtUTThYX3UwWXRncHN3ajZqcUgwZXo5dW0ydmswbjlrQUx0ZEZkekNyNlNpLW9sTnhCRnlQVGFfa1loMU41cnhPYjc0OGdCLS1DY0tzcVVZU1RiMkI5YUtaVVlQUHNULTN6UE9aT2tSWmRvLXAzMDR0eDVILWpVNVlVdGVvOEl5WHlkZmM1cExZenlTcG5zQQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 12:03:45 GMT",
+      "source": "Sou Portista",
+      "title": "FC Porto disponibiliza mais bilhetes para a deslocação a Leiria - Sou Portista"
     },
     "1fc3f8a559fa654e": {
       "id": "1fc3f8a559fa654e",
@@ -1370,6 +1393,13 @@
       "pubDate": "Tue, 24 Nov 2026 18:16:56 GMT",
       "source": "Record",
       "title": "PORTUGAL X ISLÂNDIA: APP CARTÃO CONTINENTE JÁ TEM À VENDA BILHETES PARA APOIAR A SELEÇÃO NACIONAL FEMININA - Record"
+    },
+    "8e816d43c6d0bf37": {
+      "id": "8e816d43c6d0bf37",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGptNXBZOWtTR1hTVXJ5QjEtRE9JbnJsaEJwZExLVElVY00tQXNISzVRQWRESHJfTHRqcnlZaVRyb1RXU0R3VTladU1Qdi1VUWtvTng0em44TjYwcHU2ZU5kaF9RRFR3R3V6Q1pBcnNmczMzSV9halBDdGJlUVNLejVucEl5Nk1HNjlkUWJQNkVLRVJUOFJMSUlOZU8tcjNoS0U1cHhSVG5FTVVZa2hXdkFiMkF1VlV1bmgyMExGU0JNdm1OVkhqbHZzTUdVeW1VbHQyMA?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 22:13:47 GMT",
+      "source": "Sou Portista",
+      "title": "Bilhetes para a deslocação a Leiria disponíveis online a partir deste domingo - Sou Portista"
     },
     "8f3266a1f739de6b": {
       "id": "8f3266a1f739de6b",

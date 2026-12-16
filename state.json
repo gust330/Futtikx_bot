@@ -502,6 +502,22 @@
       "subcategory": "FC Porto",
       "title": "FC Porto - Notícias - Nova tranche de bilhetes para Leiria — Disponíveis a partir das 15h00 desta segunda-feira",
       "url": "https://www.fcporto.pt/pt/noticias/20261214-pt-nova-tranche-de-bilhetes-para-leiria"
+    },
+    "20261216-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-b-sporting-b": {
+      "excluded": true,
+      "id": "20261216-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-b-sporting-b",
+      "status": "on_sale",
+      "subcategory": "FC Porto B",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto B-Sporting B — 15.ª jornada da Segunda Liga disputa-se às 18h00 de terça-feira, no CTFD Jorge Costa",
+      "url": "https://www.fcporto.pt/pt/noticias/20261216-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-b-sporting-b"
+    },
+    "20261216-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-baskets-bonn": {
+      "excluded": true,
+      "id": "20261216-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-baskets-bonn",
+      "status": "on_sale",
+      "subcategory": "Basquetebol",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto-Baskets Bonn — 6.ª jornada da Champions de basquetebol joga-se a 23 de dezembro (17h30) no Centro de Desportos e Congressos de Matosinhos",
+      "url": "https://www.fcporto.pt/pt/noticias/20261216-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-baskets-bonn"
     }
   },
   "press": {
@@ -693,6 +709,13 @@
       "pubDate": "Thu, 17 Sep 2026 05:00:00 GMT",
       "source": "FC Porto",
       "title": "Notícias - Bilhetes à venda para o FC Porto-SSC Napoli - FC Porto"
+    },
+    "228cc11d175e570e": {
+      "id": "228cc11d175e570e",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXVQeTN1cnB1aV9wNlUza3JVMXRDM1NHNW50S01SbFU2SS0xX2s1TUVwckxKNHE3dngxVVNYLXlacDg3MzExU0V3VE1YRU1nM0MxbE5iQXk4bGxwN3ByTHl1UEtqR3lzcFgwWmt0RlB0T0hubVRZa2lzcVNlQ2dWQy1NZzY3Z1VDTFJ3b0hpbFU1am5FYzhTNmdsMlBIR0lvdkFwV1duYw?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 05:31:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informação sobre os bilhetes para o FC Porto B-Sporting B - FC Porto"
     },
     "24d8df5544e1bd5a": {
       "id": "24d8df5544e1bd5a",
@@ -896,6 +919,13 @@
       "pubDate": "Sat, 31 Oct 2026 11:05:03 GMT",
       "source": "Record",
       "title": "Libertadores: Flamengo pede adiamento da venda de bilhetes da final devido a ex-Sporting - Record"
+    },
+    "44401cc7c63f6b85": {
+      "id": "44401cc7c63f6b85",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOENKWVhvZkRqZndhT0VtR2wtb0NuN3BhVEtZNG52bzRhTFlUcjFXdmhQZDFvVmdsZi1aMEVMc3JxakpVNzRaUEhzbUpwd1pvWU10ZENpWl9xcFRnOWhWX0JGbkp5cmdKTGdURlFYTmRBSWstcmF1TGpkWGtNQl92dFJVLTlBMmo5RXFhWTFucGpxazBGYk4xd1BhcXpiSnRRMEJBYlJuSk15U2JiOGgxVkwzTnRka2xUZkVyZjRYZi1EbGdtaVVOVFlMSjFxZlJzX1N2Z01GVmUtblFpc3MtQUR30gHXAUFVX3lxTE1zU3dZYl8zdEsycmRwRXJjdDJocldUZmZaVTB6ZjFaYkRMeXlTWHhSc1IxSlVCRy1zU1ItdmN4LTI4MzhhVHhWTkFnRUdjNmFvTXJDbUh2Q2hOcjg2RnA1cFAtRDhDNkZ2dDR0V2d3UkpoajhaOXUxRzNRR1VCOHNWUXZNTW9jU1BGbkliZWZPUm9OR1kwamk5RlZHSzJaR3lyY19UekxwNWZod3hDYlRMbjJNb3JZRnp2M0FLNnNWdWl0aDBDWHdoTDlROFRoWTdEMDQ2QTRr?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 18:15:00 GMT",
+      "source": "Record",
+      "title": "Benfica anuncia venda de bilhetes para o dérbi com o Sporting na Luz - Record"
     },
     "44a38947587e2575": {
       "id": "44a38947587e2575",
@@ -1324,6 +1354,13 @@
       "source": "TVI",
       "title": "Champions: FC Porto anuncia bilhetes esgotados para visita a Roterdão - TVI"
     },
+    "803f38743a34a7e2": {
+      "id": "803f38743a34a7e2",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORXJrYi13NHVsckdXYkhNbFdOTF9TdkJXbEUxVGxLUDJ3NjYybjREbmRaMjRNNTV0TnNQUDNfQjZWeXk2cUE0MHVCWGRHNzh3S21qUWhvcnhvandzLWZka1pxVkRvbHVmUjlEVnRRcTFLRG5oa01zX2djTGFXTkxyTzM3RVVidU1jdmoyY2ZYYjc4TVhxTnNuUkU1dEw4Mkx6SnBwdUNHemZ0UTJUUVNJQzBZTmxSc0ZadnZYQUpxR0VCS1hyMjB1eXNEVFBWY0h3LXZUeGUwcGx6Vm8xWVlXWGNIV0lIeHZSNEdjX9IB5wFBVV95cUxQWXQtQXNRTTd1UHVoRE01YnBIcGZfNndKMTBfYlRVbkp2VDRJeFppRHVFZy1MLUYyWV96UjdjQWQxR05yN1ljMk9mYnVVZzg4NFAzZzNEVXJ6MzFPXzd6MldSby1qaXpmd19IVFQxblJsOERMWHVtUU84WndmTTZlRnhLT0lvQnkyRlF4UHF0LXJYRHoycHZvWTJBSVhMRzhLaDFSQm9STXU0bWM0NE1XdXlsbzNmTFJnV1lMd1RvTUMyVS1XbW8xOVlxWFNHNi1kQ3lfdEpXWWtrVjZCdUJwSkNBeUI2X0E?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 17:58:21 GMT",
+      "source": "Record",
+      "title": "Sporting disponibiliza bilhetes para meia-final da Taça da Liga com o Famalicão - Record"
+    },
     "817ad0f73f624d77": {
       "id": "817ad0f73f624d77",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdUg3MUsxRmczY3B4c3NNNm9WMS1wNU5zWWlvYno0cVhDMUZTZUpwR25yVEhkTEEzUTdjc2JUaUE4VDN6Zlh6U2hBanlhTlIzX0dCTm5PRzJhT3pBelp0Nnc1SEpVcjhobTFnbVpoY0hRUWtiNjJTUWZGYUhqQ0hpTUQ2MHdjMEVOcWZZb2dqaGFaQmZSZU95UldwMjA1a2o4WDlGLTg3Tmx6bmkzTzlONXZyaHhDdzQzZWo2aW5ZWGhQSUxuTDJuWEZuaWc0ZllsQ3RCb3MyRWZTeVJJLUtRU1kxY01uOUhm?oc=5",
@@ -1649,9 +1686,9 @@
     "bf9b464b2bad2274": {
       "id": "bf9b464b2bad2274",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMm1weUFRT3o3S2U1TmxqOW1nckU1NXoyWGMwODlTZ19UN1lGcW1sSlJHRVlVQzNFRnJfcHpVVG5fY1AzeVFLYmVTOUZmWlE3LWp2NEV0N1B6UmZTaFlyMTh2elQ5WXQ0ak5KYTg1XzhFVWVrY2tpeGtRdGpYOWtVMDZ4SjJ0LWtIb2RYZnp0bGJFbkU2ZUszZGZzZzEwYUNjRWpEYkNaM2c0X2xKcEo0SEpwbmtJd1d3?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 11:17:00 GMT",
+      "pubDate": "Wed, 16 Dec 2026 16:20:00 GMT",
       "source": "Site Oficial do Sport Lisboa e Benfica",
-      "title": "FC Porto-Benfica: venda de bilhetes - Site Oficial do Sport Lisboa e Benfica"
+      "title": "FC Porto-Benfica: bilhetes temporariamente esgotados - Site Oficial do Sport Lisboa e Benfica"
     },
     "c130c9caa37cda9b": {
       "id": "c130c9caa37cda9b",
@@ -1820,6 +1857,13 @@
       "pubDate": "Mon, 07 Dec 2026 13:16:00 GMT",
       "source": "O Jogo",
       "title": "Bilhetes para receção do Gil Vicente ao Sporting à venda em Barcelos - O Jogo"
+    },
+    "e099cb864e52243e": {
+      "id": "e099cb864e52243e",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXhfUUI0WVhJZlA0dHI1d0RLRjZ1S0lVWWJHMEd3UnN2NzVfTUhTUUI5TzB4VjFDS1h3SjdLT0h3OGxhQS1OUndsWm1JaFlyMjVoNzdSc2tobmxRakJlLUt4UWJoY3FCUmk2aEhFcWFZYmtVVWp1Y24tRkswcS1Pam9KM1BCOEVaY2RlZkNlbTB3a1lRNWRxVWlHdG03eVF5TmhkNWd6bw?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 09:11:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informação sobre os bilhetes para o FC Porto-Baskets Bonn - FC Porto"
     },
     "e0f0b0b04729b1b9": {
       "id": "e0f0b0b04729b1b9",

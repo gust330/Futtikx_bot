@@ -526,6 +526,22 @@
       "subcategory": "FC Porto",
       "title": "FC Porto - Notícias - Bilhetes para Famalicão à venda online — A partir das 10h00 desta sexta-feira",
       "url": "https://www.fcporto.pt/pt/noticias/20261217-pt-bilhetes-para-famalicao-a-venda-online"
+    },
+    "20261217-pt-informacao-sobre-os-bilhetes-para-o-castelo-da-maia-fc-porto": {
+      "excluded": true,
+      "id": "20261217-pt-informacao-sobre-os-bilhetes-para-o-castelo-da-maia-fc-porto",
+      "status": "on_sale",
+      "subcategory": "Voleibol",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o Castêlo da Maia-FC Porto — 13.ª jornada da Liga feminina de voleibol joga-se no domingo, às 16h00, no Pavilhão do Castêlo da Maia",
+      "url": "https://www.fcporto.pt/pt/noticias/20261217-pt-informacao-sobre-os-bilhetes-para-o-castelo-da-maia-fc-porto"
+    },
+    "20261217-pt-informacao-sobre-os-bilhetes-para-o-gc-coruche-fc-porto": {
+      "excluded": true,
+      "id": "20261217-pt-informacao-sobre-os-bilhetes-para-o-gc-coruche-fc-porto",
+      "status": "on_sale",
+      "subcategory": "Hóquei em Patins",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o GC Coruche-FC Porto — Duelo dos 32 avos de final da Taça de Portugal joga-se às 16h00 de sábado em Santarém",
+      "url": "https://www.fcporto.pt/pt/noticias/20261217-pt-informacao-sobre-os-bilhetes-para-o-gc-coruche-fc-porto"
     }
   },
   "press": {
@@ -725,6 +741,13 @@
       "source": "FC Porto",
       "title": "Notícias - Bilhetes à venda para o FC Porto-SSC Napoli - FC Porto"
     },
+    "218ec2a06f780816": {
+      "id": "218ec2a06f780816",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQU41NldVYjl3MWFtWlFNQ2dYWThoSkM0X3VRYmVQb3c1RERQUHNONDh4TDFfREZ2TXNIakdmcDRyRTlkNWV0OF9KdFdsVTlQd0YtWG01a1Q0UF9kUC1ndE81b2NlQ3YwREYzNGp1ZGliUkRCM01zQUVHSkJxZld3QnB5Uk82RFdMUXhsLTlpQWZoTm1vdFVJRXhnOWltdU1vaU9rVHZOM3ctTXRGRERr?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 17:28:00 GMT",
+      "source": "A Bola",
+      "title": "Bilhetes esgotados! Clássico entre Benfica e FC Porto já mexe - A Bola"
+    },
     "228cc11d175e570e": {
       "id": "228cc11d175e570e",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXVQeTN1cnB1aV9wNlUza3JVMXRDM1NHNW50S01SbFU2SS0xX2s1TUVwckxKNHE3dngxVVNYLXlacDg3MzExU0V3VE1YRU1nM0MxbE5iQXk4bGxwN3ByTHl1UEtqR3lzcFgwWmt0RlB0T0hubVRZa2lzcVNlQ2dWQy1NZzY3Z1VDTFJ3b0hpbFU1am5FYzhTNmdsMlBIR0lvdkFwV1duYw?oc=5",
@@ -785,8 +808,8 @@
       "id": "2d7db27e4a4eeb20",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWZqdXphb2lSR3BzTnY1V29YNkxiNFp4alJsd3MtY1hxWnduakEyalc0Z3NCSm5rMUJBUmx2ZXVxdmY5WEdMQXpIc0tlZ2ozWkUyRW9VNFBmS0Z3WU9waHZzbVR5Mldtc2FUUmN1ZTVNTzAzSDVUYnNueFdlLVl6NUtnQUZIeHVfQ3ZDczQwcHJtTnJIZzRjN3hFVTdMTFZENWhLaVBXRGl6MUd1VnRfOUZ5TWdxLTFEc0JQZERuZmplNDc2?oc=5",
       "pubDate": "Thu, 17 Dec 2026 14:48:40 GMT",
-      "source": "superportistas.pt",
-      "title": "Bilhetes para a deslocação do FC Porto a Famalicão à venda a partir de sexta-feira - superportistas.pt"
+      "source": "Sou Portista",
+      "title": "Bilhetes para a deslocação do FC Porto a Famalicão à venda a partir de sexta-feira - Sou Portista"
     },
     "2e66956fd6416513": {
       "id": "2e66956fd6416513",
@@ -997,6 +1020,13 @@
       "pubDate": "Wed, 09 Dec 2026 15:19:23 GMT",
       "source": "Jornal TVS - Vale do Sousa",
       "title": "Águias de Figueiras recebe o FC Porto Vintage num jogo solidário com bilhetes a 2 euros - Jornal TVS - Vale do Sousa"
+    },
+    "4e02a87fb9c21444": {
+      "id": "4e02a87fb9c21444",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNlM0UkxSQUxyM1NXYzhtRmN0YmRYQWw0X0xYNk5xc1IySENKekg3MHlQWG1KQWc3eVRwa1lhTkpzb0JhdklYVEpjNUNJZEM2VVV4MWdzc0Z4dHo0WERsS2dNTFl1Qk9Jc0FJVFBQU0REdTFsa2UybUl3bVlicVItRFpQRl9uYXFzWFozWW5zY0pkR3dLMkt0bFladWVQQndyNnhjeThjMUk0TFJM?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 16:28:00 GMT",
+      "source": "SAPO",
+      "title": "Bilhetes esgotados! Clássico entre Benfica e FC Porto já mexe - SAPO"
     },
     "4e31264b77e8bcd1": {
       "id": "4e31264b77e8bcd1",
@@ -1383,6 +1413,13 @@
       "source": "Record",
       "title": "Sporting disponibiliza bilhetes para meia-final da Taça da Liga com o Famalicão - Record"
     },
+    "8160c7487009d753": {
+      "id": "8160c7487009d753",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjdjLU93YVNzdElwei1HSEhnNFlpaVRkR25qakEtTGU0Q09qeV9xMl9vM3RkQkk5LTg0NUY0eUUwNW5BeUZudHlrekRFeG1wdU9ZekFmcS1VNWhJc0RsUmQ0Z2hsU3FLN3ByTG5zMUVDSlpYbHlSVHJ6Y25Jay1HM2NrcldjWnBOdDlWRXB0TWUwSTJ5SGJKWGJ6R0pLQQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 15:29:00 GMT",
+      "source": "Jornal de Leiria",
+      "title": "Bilhetes para a final four da Taça da Liga à venda em breve - Jornal de Leiria"
+    },
     "817ad0f73f624d77": {
       "id": "817ad0f73f624d77",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdUg3MUsxRmczY3B4c3NNNm9WMS1wNU5zWWlvYno0cVhDMUZTZUpwR25yVEhkTEEzUTdjc2JUaUE4VDN6Zlh6U2hBanlhTlIzX0dCTm5PRzJhT3pBelp0Nnc1SEpVcjhobTFnbVpoY0hRUWtiNjJTUWZGYUhqQ0hpTUQ2MHdjMEVOcWZZb2dqaGFaQmZSZU95UldwMjA1a2o4WDlGLTg3Tmx6bmkzTzlONXZyaHhDdzQzZWo2aW5ZWGhQSUxuTDJuWEZuaWc0ZllsQ3RCb3MyRWZTeVJJLUtRU1kxY01uOUhm?oc=5",
@@ -1586,6 +1623,13 @@
       "source": "SAPO",
       "title": "Benfica: mais bilhetes à venda para o jogo da Taça de Portugal - SAPO"
     },
+    "a1b1832f8616d7e6": {
+      "id": "a1b1832f8616d7e6",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjBOOXByanhzcE56WEFENW93U1pSZ2R1Uzc3NHNnVGtGTENNMTA4UW9IWTdoa0sxNFZ1Nm9JbG5zQTNFU0tEdDZiUTc5NHlDekJ4QlNHRFFTdE1yTHpjNF9ZVnNOdWc5aGhuX2lVQ09OQ3E2R3BQdUt2T0hpZFFoREhwZXR1RUVCRTRNaFBn?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Bilhetes para Famalicão à venda online - FC Porto"
+    },
     "a2cab3eaddbd1b2a": {
       "id": "a2cab3eaddbd1b2a",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPS25uN1h1OWs5Q2dYY0VIckpwUnB0cV9FZU5hREdGSGUxNGRqY0sxNkRFTFB4SnkwMlZFeGkyQXhLXzZneW1WUzFHa2plRDFPRjZONXhLaVVodHFyV3FKSlhCS2E4ZW5aYTlwVVJ2Z1J3cTdUOXNMckRKQlk1RkxiYXRHSHBQb1FzYTlZTEd6OXNrRngwQjNQX1ZENFNvZnlTaDRCajc2NVNUbU9ULWpVSERGZUhLRTdNbTRfNGlpcHNZUUdlTzZfblg1TVJVUFNqTzlFMHR3dFFoNnZuZUJZd1hWRVh5dG44QlhWcFN6V1M1bk5j0gHPAUFVX3lxTE9GX1JwZkFmdXBNa3Z5YzF0a1N0R2c3SjExdEJqeEdXS2p4QmxYSmROUThNUTgzMmR5THVzR094TkRBY1gyWWJXZS1qdDA4M3pwNy1fZTlGSC0xUGFXdUE3UG14OU4yV0pkYzJROEpxVkltZ1VtbExacVV5QTBOWi1LUzhnMldSVWVRT3dueEFKSHBJV3RBU2F5T2tDZVJld1MtOXExVl9nZEZabWdLV0UwSzB5LVcwN2d0ZTd5SDI0UUZFZjZiYUhXUGVuSjA2RQ?oc=5",
@@ -1708,9 +1752,9 @@
     "bf9b464b2bad2274": {
       "id": "bf9b464b2bad2274",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMm1weUFRT3o3S2U1TmxqOW1nckU1NXoyWGMwODlTZ19UN1lGcW1sSlJHRVlVQzNFRnJfcHpVVG5fY1AzeVFLYmVTOUZmWlE3LWp2NEV0N1B6UmZTaFlyMTh2elQ5WXQ0ak5KYTg1XzhFVWVrY2tpeGtRdGpYOWtVMDZ4SjJ0LWtIb2RYZnp0bGJFbkU2ZUszZGZzZzEwYUNjRWpEYkNaM2c0X2xKcEo0SEpwbmtJd1d3?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 16:20:00 GMT",
+      "pubDate": "Thu, 17 Dec 2026 16:24:00 GMT",
       "source": "Site Oficial do Sport Lisboa e Benfica",
-      "title": "FC Porto-Benfica: bilhetes temporariamente esgotados - Site Oficial do Sport Lisboa e Benfica"
+      "title": "FC Porto-Benfica: bilhetes esgotados - Site Oficial do Sport Lisboa e Benfica"
     },
     "c130c9caa37cda9b": {
       "id": "c130c9caa37cda9b",

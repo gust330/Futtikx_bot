@@ -542,6 +542,14 @@
       "subcategory": "Hóquei em Patins",
       "title": "FC Porto - Notícias - Informação sobre os bilhetes para o GC Coruche-FC Porto — Duelo dos 32 avos de final da Taça de Portugal joga-se às 16h00 de sábado em Santarém",
       "url": "https://www.fcporto.pt/pt/noticias/20261217-pt-informacao-sobre-os-bilhetes-para-o-gc-coruche-fc-porto"
+    },
+    "20261218-pt-bilhetes-esgotados-para-famalicao": {
+      "excluded": false,
+      "id": "20261218-pt-bilhetes-esgotados-para-famalicao",
+      "status": "on_sale",
+      "subcategory": "FC Porto",
+      "title": "FC Porto - Notícias - Bilhetes esgotados para Famalicão — FC Famalicão-FC Porto, da 15.ª jornada da Liga Portugal, joga-se segunda-feira às 20h45",
+      "url": "https://www.fcporto.pt/pt/noticias/20261218-pt-bilhetes-esgotados-para-famalicao"
     }
   },
   "press": {
@@ -670,6 +678,13 @@
       "pubDate": "Tue, 10 Nov 2026 11:48:00 GMT",
       "source": "SAPO",
       "title": "FC Porto divulga preço dos bilhetes para o clássico com o Sporting - SAPO"
+    },
+    "171cd79960b763de": {
+      "id": "171cd79960b763de",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZEZQTWE3MjV1OExEcXd1NlE1WWVMbTh2bEVwdkVGbFQ1Q3RwMDlNakZGbmlKME5TR3BXM21GeUVuQXhvV1NVSEozVWZUUnZKZlFBZ1poLWtoOXhJeGs4Sm1vZFdha1dTTDhaQXdqZHdiRGJlU0FhWkt0amlpTnVCc0hIZTVaNkhjYWI3UDhuR2Rqa3ZvUjZ3SXdNeHc5MmFTaTkxZHB1eU9RcFhKdkJJVVlTYkVhMkNlWmFlOEhkMV95djNNQWhHVjk0dkNsQVE3QTBDVl9KU09YWUtM0gHXAUFVX3lxTE1zU3dZYl8zdEsycmRwRXJjdDJocldUZmZaVTB6ZjFaYkRMeXlTWHhSc1IxSlVCRy1zU1ItdmN4LTI4MzhhVHhWTkFnRUdjNmFvTXJDbUh2Q2hOcjg2RnA1cFAtRDhDNkZ2dDR0V2d3UkpoajhaOXUxRzNRR1VCOHNWUXZNTW9jU1BGbkliZWZPUm9OR1kwamk5RlZHSzJaR3lyY19UekxwNWZod3hDYlRMbjJNb3JZRnp2M0FLNnNWdWl0aDBDWHdoTDlROFRoWTdEMDQ2QTRr?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 18:08:00 GMT",
+      "source": "Record",
+      "title": "Benfica anuncia venda de bilhetes para o dérbi com o Sporting na Luz - Record"
     },
     "185f81c97b191480": {
       "id": "185f81c97b191480",
@@ -1476,6 +1491,13 @@
       "source": "Record",
       "title": "FC Porto esgota bilhetes para o Feyenoord - Record"
     },
+    "861ed14867f2d75e": {
+      "id": "861ed14867f2d75e",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPam90eEQtNDRua2REdS1HcFlGdl9wd0RXcmhhdnByNTVKMHBlZUtfSUZ5UUtBY19NdW83VnRvVHpYdXdMaDlnUTlQaHBNS3JVWU1oTzJ0RzRKTHhKMFZFaFF3QmtYMHMzM000VnhXVXo4TWNCaEstalpoeHYwNllPc0ZFVXlGNnc?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 04:18:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Bilhetes esgotados para Famalicão - FC Porto"
+    },
     "876859d1b52aeeb2": {
       "id": "876859d1b52aeeb2",
       "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPN2dRZ1pLeTlBbW1nSDk1N2NaOVBZUDBTdE9Yc21LRHhiTE9Ed01FSGhhZGJqdUx0amJtLXRPeWxiVFhJR3ZmQzJsN2o0S21ZREZTYW0ybTY5a0VjM3lSUUgyQkRYZ2R3MG1FZVVMVVJERmo4eWZFSUNDT1lURkc2UUdQdkhSREdQdl80bkpsRl9sTWdtUE9OT3N2RERLcm90T3RYQkNsbWdJSFpuTUI2a19RaUMzazV4S045MVhZVnRVblNSQjhKRURYVm1yaFVJSjl2Tm9jYkozSVIybU81aXJRVHVpX3ZsWnFvSHBFaTFhWmJmTGhuVVJJQlZfOFR3M3FHS0c5Z0lpRmdWbkFqZkZ6MkVnNlBkdXh0WDQ1a00wQXNKeXY2aVd4SUzSAYwCQVVfeXFMT1Z5TVU1UDRzRlVsMXR5TDJ6RXhRLVFkaVRpaGpUZEttcFhWQnVORzllandJZUFmdGVWSzZBaFRhZU9scnotQmlPYmZjSWxqWFlfOHl0Zm9kTjM2bEVUeU50cHNCZnltMUhDMVpZWi1sWE11eURoNlFFMEt4S2hLTmM4YTEwbkZGcXowZHF4SEVYcElROGVNNmFrcjJoYmNXaWJlMXVESFplWGZYemlUZnpEeDl5VFhzeWw4U2dJc1U5YU00WEtSd0NTRy1lS0QyTkstWHFCV1YwLTctRTFHVGJfaUNPWjVYT3dUWkcxUTdESkZabHo3M0xwOVpGc1RzcExrY2h2X0FvOGdqRg?oc=5",
@@ -1902,6 +1924,13 @@
       "pubDate": "Thu, 29 Oct 2026 15:21:00 GMT",
       "source": "O Jogo",
       "title": "Estádio da Luz é o palco escolhido: U2 regressam a Portugal em 2027 e há datas para a venda de bilhetes - O Jogo"
+    },
+    "de0a14d0ac76438a": {
+      "id": "de0a14d0ac76438a",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdHFHTEZGR1Y1YVBBOFJuYUM5VkU3VUR6MGNjSzdTUl81QWF5SUFaV21CdmFHUGJkQWkzOWVicWx6SjJjRXlsdmpzdlMxRXFZUVJIdmprSU0tb25HLUdzTXQ1TXFUV1c2NExEUC1zWGNsQllmT25nZ0hQTFQyaU1XcmxyXzR2OG9ncnZz?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 03:00:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Nova tranche de bilhetes para Leiria - FC Porto"
     },
     "dea642ceb89913e6": {
       "id": "dea642ceb89913e6",

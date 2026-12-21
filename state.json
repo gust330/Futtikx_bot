@@ -558,9 +558,40 @@
       "subcategory": "FC Porto",
       "title": "FC Porto - Notícias - Bilhetes esgotados para Famalicão — FC Famalicão-FC Porto, da 15.ª jornada da Liga Portugal, joga-se segunda-feira às 20h45",
       "url": "https://www.fcporto.pt/pt/noticias/20261218-pt-bilhetes-esgotados-para-famalicao"
+    },
+    "20261221-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-ca-queluz": {
+      "excluded": true,
+      "id": "20261221-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-ca-queluz",
+      "status": "on_sale",
+      "subcategory": "Basquetebol",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto-CA Queluz — 12.ª jornada da Liga de basquetebol joga-se dia 29 às 20h00 no Dragão Arena",
+      "url": "https://www.fcporto.pt/pt/noticias/20261221-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-ca-queluz"
+    },
+    "20261221-pt-informacao-sobre-os-bilhetes-para-o-hc-braga-fc-porto": {
+      "excluded": true,
+      "id": "20261221-pt-informacao-sobre-os-bilhetes-para-o-hc-braga-fc-porto",
+      "status": "on_sale",
+      "subcategory": "Hóquei em Patins",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o HC Braga-FC Porto — Duelo em atraso da 5.ª jornada do Campeonato Nacional de hóquei em patins joga-se no Pavilhão das Goladas (terça-feira, 21h00)",
+      "url": "https://www.fcporto.pt/pt/noticias/20261221-pt-informacao-sobre-os-bilhetes-para-o-hc-braga-fc-porto"
+    },
+    "20261221-pt-informacao-sobre-os-bilhetes-para-o-nun-alvares-b-fc-porto": {
+      "excluded": true,
+      "id": "20261221-pt-informacao-sobre-os-bilhetes-para-o-nun-alvares-b-fc-porto",
+      "status": "on_sale",
+      "subcategory": "Futsal",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o Nun’Álvares B-FC Porto — 15.ª jornada da 3.ª Divisão de futsal joga-se no dia 2 de janeiro às 19h00 em Fafe",
+      "url": "https://www.fcporto.pt/pt/noticias/20261221-pt-informacao-sobre-os-bilhetes-para-o-nun-alvares-b-fc-porto"
     }
   },
   "press": {
+    "0016c975a21fce0f": {
+      "id": "0016c975a21fce0f",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnZtcW5weEJCS1k4TUxMMnVUbEZwd2xscVd5WXhFbl8yN01pVFM1TFZLUVVURGJ5dHBmYXQ2UzFqaXFtNGtGNlZ3ekYwWi1PbVQ3UnVURGlVWFFMLThDb0xWeHIwcXcyYmI5WmJxUWlSWllfblFMOVo0WGNIM1BzdEMzbi0yMDRIVHlVbFpSZXp0THRaazd2RnRnd2syeENnM29jQ0dsYTU?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 03:43:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informação sobre os bilhetes para o Nun’Álvares B-FC Porto - FC Porto"
+    },
     "00ce1cf3ff127f0e": {
       "id": "00ce1cf3ff127f0e",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMC16Z3dvMzVQQnhzS29memNBTWtld014RFZBMWdid1dBQ3BjZmpZTF8zRkdTR0t4b3pIYWtZeEk2S2t4Y0l3RVF0alZjTDEtM0FMX3NUZU5uYldqUjBaRkpid2UxeHNUa1JYSUNJTElEQ2YxSFYzanZ1NUVBNkp1ZDA4UUVBTEdBdHhVVUZMZzNqZkVoQVZiUUFrRFlyRWtzbUxOSW9vWEZqTEpRcmlsZXZUS0drSlN4?oc=5",
@@ -1351,6 +1382,13 @@
       "pubDate": "Thu, 29 Oct 2026 15:02:00 GMT",
       "source": "O Jogo",
       "title": "Bilhetes para receção do Gil Vicente ao Vitória custam entre 40 a 60 euros - O Jogo"
+    },
+    "773623bc54d6e141": {
+      "id": "773623bc54d6e141",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSm1JN0NnTUxkeFlCTS1YcmdiMmJOdkVWZnpTSl9FdmJ3N01rako5bUx4VThhdjVYcGlJeE5jXzlzc2hrbkVoeEtvbHNrdlZwNXU2M3NoTkd5S1pBU2FkX3pSY0ZjcnVZZ2Q3d0RVcG9nTFpfb284dGFPU2cxSEtuUmpydGhHTVVjYlpHUnIySEl4OU0wV3NkUUtFWUVaMnA1Zklz?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 04:23:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informação sobre os bilhetes para o FC Porto-CA Queluz - FC Porto"
     },
     "779223f5a0ee89d5": {
       "id": "779223f5a0ee89d5",

@@ -582,6 +582,30 @@
       "subcategory": "Futsal",
       "title": "FC Porto - Notícias - Informação sobre os bilhetes para o Nun’Álvares B-FC Porto — 15.ª jornada da 3.ª Divisão de futsal joga-se no dia 2 de janeiro às 19h00 em Fafe",
       "url": "https://www.fcporto.pt/pt/noticias/20261221-pt-informacao-sobre-os-bilhetes-para-o-nun-alvares-b-fc-porto"
+    },
+    "20261222-pt-bilhetes-a-venda-para-o-fc-porto-academico-de-viseu": {
+      "excluded": false,
+      "id": "20261222-pt-bilhetes-a-venda-para-o-fc-porto-academico-de-viseu",
+      "status": "on_sale",
+      "subcategory": "FC Porto",
+      "title": "FC Porto - Notícias - Bilhetes à venda para o FC Porto-Académico de Viseu — Estádio do Dragão acolhe o duelo da 21.ª jornada da Liga",
+      "url": "https://www.fcporto.pt/pt/noticias/20261222-pt-bilhetes-a-venda-para-o-fc-porto-academico-de-viseu"
+    },
+    "20261222-pt-bilhetes-a-venda-para-o-fc-porto-casa-pia": {
+      "excluded": false,
+      "id": "20261222-pt-bilhetes-a-venda-para-o-fc-porto-casa-pia",
+      "status": "on_sale",
+      "subcategory": "FC Porto",
+      "title": "FC Porto - Notícias - Bilhetes à venda para o FC Porto-Casa Pia — Estádio do Dragão acolhe o duelo da 23.ª jornada da Liga",
+      "url": "https://www.fcporto.pt/pt/noticias/20261222-pt-bilhetes-a-venda-para-o-fc-porto-casa-pia"
+    },
+    "20261222-pt-bilhetes-a-venda-para-o-fc-porto-rio-ave": {
+      "excluded": false,
+      "id": "20261222-pt-bilhetes-a-venda-para-o-fc-porto-rio-ave",
+      "status": "on_sale",
+      "subcategory": "FC Porto",
+      "title": "FC Porto - Notícias - Bilhetes à venda para o FC Porto-Rio Ave — Estádio do Dragão acolhe o duelo da 19.ª jornada da Liga",
+      "url": "https://www.fcporto.pt/pt/noticias/20261222-pt-bilhetes-a-venda-para-o-fc-porto-rio-ave"
     }
   },
   "press": {
@@ -647,6 +671,13 @@
       "pubDate": "Mon, 16 Nov 2026 16:13:04 GMT",
       "source": "Sou Portista",
       "title": "Bilhetes para o SC Tomar-FC Porto em hóquei em patins já estão definidos - Sou Portista"
+    },
+    "0b1d4bb494537a0a": {
+      "id": "0b1d4bb494537a0a",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORjVzcTRrd3cwc0tLX3dKT0pyRjhkMVlYVWtISFFyWjVsT082bkViSEdBcVF2dnJmVW5sdjBKUEhFSzNzUVJFazdsY0dlYnJSWmFtTHJvVVNHQzFkTDJWSVJyNXEzYWE4U0VjcDFTckt0VU9aS0R5ZGpzQ0NoRFIxQlZCNENDTzlGT1FJR0FJZGFMZXFyaXpTeERYcm5jMng1WWhzTnQxbEgxalRxa0tZZDlXdXpqSTRSdXNGSXU2ck8yMGctMG1ZbnZFMHpRLVdPeXJrbm9FTmd6UdIB1AFBVV95cUxPcmpUUWt3QVh3Mm5lQkdlejlqc2ZwVmtrbmJ6MFVGcWhwOUpQRVIwMnM3YTN3ZDFFWVVQaXVHUnhyaGg5aTV1SnEyNjRudXBSeWNqbTZ5TjVDM1V5TXdDZXppUXNnclBBLTNMVTBCUmFlUU5DOVJXeGVTWkFDWWVJYVp1eml1VFI0VlUxSFpPSVhXZTFNak9naTVVUzBKUVBET0hXNWtPNXR5T3YyVWF4bU5DZ1F5bjY3RzE3UDktZEpwV3BnRmtxblRRcE9BMGtvamNBSQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 11:26:31 GMT",
+      "source": "Record",
+      "title": "Bilhetes para as meias-finais da Final Four da Allianz Cup já estão à venda - Record"
     },
     "0c1204f82bb600ca": {
       "id": "0c1204f82bb600ca",
@@ -907,6 +938,13 @@
       "source": "diadejogo.pt",
       "title": "Adeptos do FC Porto esgotam bilhetes para o De Kuip - diadejogo.pt"
     },
+    "33fe81bbc8ad3b45": {
+      "id": "33fe81bbc8ad3b45",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaGxLdkJiZXFIelljV3E3LTJBZ2p6Z29MSWgtMTZGUnd6N1Q5RUhQMDZEMjZwUjVrVWdmRDgtVEpoRWE3cVZnWWtTdGdYdFRuSDRSa0RkbzJ0eVVNdWM1M2hYdXJlZjJWM1J0Rkx4N0xoWThsaUlETTE2b2ZEYWdlSko2MG80S0VzSUFydnptNDA?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 03:00:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Bilhetes à venda para o FC Porto-Rio Ave - FC Porto"
+    },
     "354de33eb2d65347": {
       "id": "354de33eb2d65347",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSHJTdmNhNnZqM3Q4aTJFaGNSSjAyeVVFWk91YkM2dm1RRlJnbjllSW93NTR0aEg3MGE3d2JJNzBXZ1dSX2x3YzlWVndxbFdRWXFid2d5Mm12SUx0dmtPb2E4MkpkMi05VXlzY1JaQmtvQ2Y1OWJxWXFTd29qY3J5Y3MwY0xuZFRMZXVSODJMYkE5ejhOWkplcEd3?oc=5",
@@ -1011,6 +1049,13 @@
       "pubDate": "Fri, 13 Nov 2026 10:54:30 GMT",
       "source": "Sou Portista",
       "title": "Bilhetes para a estreia feminina na Taça de Portugal custam 2,5 euros - Sou Portista"
+    },
+    "43fba37498e6ae2c": {
+      "id": "43fba37498e6ae2c",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1lMelNub0tUalJjOXM1TEtiRlRNd3VPUlhhN0daNk1PcHd0LVdKZFFTVUxlNmJCMWtpamdtbmtob1hlWnFYWXY5OVUzUkJWS3ladGZLVTFNSUJCNVltRG1fNkRSaFdQd0NndzEtOW5fanI2Y3VuYUU0ZU4zbHVKa0gtT2RFMXdVcExVc3BoZDVzZzdPa3ZHMVNFR1V5bWVzVHVlVWc5aXRQeU1nYVdNaUYyZw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 10:40:36 GMT",
+      "source": "Notícias de Coimbra",
+      "title": "FC Porto, Benfica e Sporting em campo. Já pode comprar bilhetes para a Final Four - Notícias de Coimbra"
     },
     "440dff6c3562ad34": {
       "id": "440dff6c3562ad34",
@@ -1208,6 +1253,13 @@
       "source": "Record",
       "title": "Sporting coloca à venda bilhetes para a receção ao Estoril no campeonato - Record"
     },
+    "5d6c9d31b8564c73": {
+      "id": "5d6c9d31b8564c73",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTRHdXFNdXRtT2NDcnR3RFg1VUVPNG8tcjlzVTA5OGNxX0x1QVcyaGFxSjNtSFZsdVlwSlhVZzY5NEY4N3pYNTE1elEzOU5UclNXZTJLSlBpZUFaRGNVVDQwX0Z5V1ZzMVJ3Skxfc29NdHFsMkZBZGhUQk9uRVlYVFctOVdkNnA4dFE?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 01:33:00 GMT",
+      "source": "Sport TV",
+      "title": "Bilhetes para a Final Four já estão à venda - Sport TV"
+    },
     "5dfe565df5884623": {
       "id": "5dfe565df5884623",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTUl0TnVYMElYNEFTZ3B0cHpzTklfRXhFTWo3LVZZQmtsSjRGaVJpam1JcExCTGQyZU53NWNvU1Nac3R0WGQ5NHN6UmxvRnV4NHBwVUxzT2V1MlF4TFhGU25jTGZnSkdPc3JTWWx1WVNNc1dTU3ZnZE5nSjRNR3U3ZFBtbDM5YW9fR0xRbg?oc=5",
@@ -1319,6 +1371,13 @@
       "pubDate": "Thu, 17 Dec 2026 01:28:00 GMT",
       "source": "FC Porto",
       "title": "Notícias - Informação sobre os bilhetes para o Castêlo da Maia-FC Porto - FC Porto"
+    },
+    "6f5f1e2906e1448b": {
+      "id": "6f5f1e2906e1448b",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORU5qSFJpWFR5bDRad2lldThDd0lrY1FuMVNWLXU2clhhT1NfUzdqVUNTNWhSQ0dPRGwzcTRCV0pJN2c1LTVrRG40dHBOX3FiRFI2Q0xPZEUwdlktYlZXNk04bXhHQ1g3Mkhxd292SVhEc3FvQ0oyZmp0a3NDQXhIWGc3RG5jMjcwdnRJMnpmcnFiaC04T2pUSmRYWWZSalNBQ05BUDNhVDh0blZPMm10eTV3VV9mdXNuTnRfTEdMTQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 11:05:00 GMT",
+      "source": "O Jogo",
+      "title": "FC Porto-Benfica e Sporting-Famalicão: bilhetes para a Taça da Liga já à venda - O Jogo"
     },
     "701cbe0ea83c3d4a": {
       "id": "701cbe0ea83c3d4a",
@@ -1508,6 +1567,13 @@
       "pubDate": "Tue, 15 Dec 2026 02:31:00 GMT",
       "source": "FC Porto",
       "title": "Notícias - Informação sobre os bilhetes para o FC Porto-UD Oliveirense - FC Porto"
+    },
+    "82f231b2871d44f6": {
+      "id": "82f231b2871d44f6",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3J0Ylc2RHBua0U2MU1HcHBSaEJVRTlESnVhWUtmZmZhcGxCeE42SFhncW0xOF9kVEtBd1A3UnQ5U1ppZ0hPc21UWlRCbmZnQ3Y3SldLNFcxTEhiLTNQdHM4MFVQb3RSNFNSSTY4M1FQNk5LdXVUbDk1a1lfZDhRN01MNWtNM2xXdm5yN3dWcTJxNnJ0bmV2aVJteXljbUVUaFJxUkhDaw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 14:00:00 GMT",
+      "source": "Jornal de Leiria",
+      "title": "Bilhetes para as meias-finais da Taça da Liga já estão disponíveis - Jornal de Leiria"
     },
     "83753d3fa1e456de": {
       "id": "83753d3fa1e456de",
@@ -1894,12 +1960,26 @@
       "source": "FC Porto",
       "title": "Notícias - Informação sobre os bilhetes para o FC Porto-AD Oeiras - FC Porto"
     },
+    "c9f764533bb15096": {
+      "id": "c9f764533bb15096",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOV9nX0ZoWTViQjAzb0tPRV9yX1B0UDFENlR1THFrSXRkOXpYRmkwU3ZlZElFTGo0eXlLUHFFN2l3aTl0aHhLTmJDSGFvdWdjc09NQll4Vm9mZmp4TnhsT0NuM0VlSHk0QmF1OFdQMzdxanA4Z1N3cFBiM29Jc1FCYW5FakxLNnJWSW1SRV9PSE12dw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 04:00:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Bilhetes à venda para o FC Porto-Casa Pia - FC Porto"
+    },
     "caef56cde8ce596c": {
       "id": "caef56cde8ce596c",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYVpPZG1XbGxWQ2x1bmI3OGZkWDJTTXNyY1J2ODJUWnJibEh1V2JBaFBVOUNwLW5KQTBqZmNOdlM3M1pzRE03OW9JeUJZcVlwamV2VjlfWGJ2UmJCdHptVEZKbkRscUZ6Tk1xVWdhaTRIVUNSZWZOcEliS3N4ZzZHQXNTeWFkMG41SWZoT1M4WVRGM0MxR3J2blB6cUw4ZlpaZWktbFFIWnY?oc=5",
       "pubDate": "Wed, 28 Oct 2026 22:49:08 GMT",
       "source": "RTP",
       "title": "Bilhetes a 15, 20 e 25 euros para a final da Taça da Liga - RTP"
+    },
+    "cd6a48dbcecbbd4d": {
+      "id": "cd6a48dbcecbbd4d",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb3NfcmxXUW1NTTBieUE3SEVZLUtYT3Q2WlFnSUZ1RURGRVdJeHBRYmFfcHBBYVJqWjVhbVhPNVdnU0FuV1AwcVY2elJsNDE0TENQd1VZNEJHOTVmQlJ6enc1M2JQOG82SktJRDFoTm1VT2J2Z293WTd4YnFBQjhEWmxCYjByZUhUUjRaWHhNYjNrTmJMbE1uTzNoZS15bFFIQW93dWZISEV1OEh0bVlZalZ4QUtmeXpCUVJ2NlBJOV8?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 09:48:00 GMT",
+      "source": "SAPO",
+      "title": "Bilhetes para a Final Four da Taça da Liga já estão à venda: saiba os preços - SAPO"
     },
     "ce1a8991ce6931af": {
       "id": "ce1a8991ce6931af",
@@ -1921,6 +2001,13 @@
       "pubDate": "Fri, 27 Nov 2026 12:23:40 GMT",
       "source": "RTP",
       "title": "FC Porto já vendeu 43.000 bilhetes para o clássico - RTP"
+    },
+    "d3ca012c167dcf0a": {
+      "id": "d3ca012c167dcf0a",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMEYyWV9INkVsSk1KUlE0MFNpSUJRRUpYbXJwM0RyOFNfRFZDM3VhM1paX2VwRFRJV3h4dXhMS2lCNGxTQ2lPV2IzMnlfTExGUjM4Nk5zellLd1lybGgxUlJrdjBDN01ERTFzRXlBS01JdHdUVFNhT3h5NmZBYVhkNVpDdkNjbjYwU0RJRWZicVQ5Y1ZzZEZmSzZzaVlBN1hQTFNqX3Q1NVllamU1MVhJUnJXOEIxdmVOOFRzSkNuX3JyYTA?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 10:48:00 GMT",
+      "source": "A Bola",
+      "title": "Bilhetes para a Final Four da Taça da Liga já estão à venda: saiba os preços - A Bola"
     },
     "d517072e84d59f1f": {
       "id": "d517072e84d59f1f",
@@ -1956,6 +2043,13 @@
       "pubDate": "Wed, 04 Nov 2026 16:27:12 GMT",
       "source": "Sou Portista",
       "title": "Bilhetes para a deslocação a Guimarães à venda a partir desta quinta-feira - Sou Portista"
+    },
+    "d87d31ac3169bed5": {
+      "id": "d87d31ac3169bed5",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd2RTNDVwM1RxZTVrRzBPRUNEZlplVklRWktmcERrR0JfZkVNOFZQRlJvV3BuT0gxY2xBNUVKZmR0b1l5QmVuTzh2YXk5RGFPWnJlNmRjNUpqc3haajJtYnV5RjJQcTlSVkktX1o0bnYxbDlfMUVBbmRDeEo1c0d2YlBuODM3aks0OXU0TWNXUUZKN0xaUE5NSVcyaW5Zd1phQmdGSlRVUUxCMXQzS2lVTVlWRlROa2ZDdER1VFBOSGtHQWFyMGc?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 09:59:00 GMT",
+      "source": "SAPO",
+      "title": "Bilhetes para as meias-finais da Final Four da Allianz Cup já estão à venda - SAPO"
     },
     "db11cd6436b5e7c4": {
       "id": "db11cd6436b5e7c4",
@@ -2215,6 +2309,13 @@
       "pubDate": "Mon, 16 Nov 2026 19:08:23 GMT",
       "source": "Record",
       "title": "Argentina também sofre no pós-Messi: venda de bilhetes prevê novo cenário desolador em Córdoba - Record"
+    },
+    "faa3a22970dc6777": {
+      "id": "faa3a22970dc6777",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0drcVNxMXJiZHpsXzQxeTFyMHpuUGhqSkpQcHQ0ZWlxRlg3UHpNSzc1QW8zNHZNNVZ4S0pGbElJd1hQa0Rybk53SEFFTVJDVnNmbFRpdzQ2bUJ1eklvQlB0YWhnanJmbEVyRHdWTGFxWWd0emJUV2hmcnhYRjRMNDdHU1lqNlg0emt0MDQ4SjFyQQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 11:19:28 GMT",
+      "source": "diadejogo.pt",
+      "title": "Final Four: bilhetes à venda entre 16 e 26 euros - diadejogo.pt"
     },
     "fc2a777d12351685": {
       "id": "fc2a777d12351685",

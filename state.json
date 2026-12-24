@@ -606,6 +606,14 @@
       "subcategory": "FC Porto",
       "title": "FC Porto - Notícias - Bilhetes à venda para o FC Porto-Rio Ave — Estádio do Dragão acolhe o duelo da 19.ª jornada da Liga",
       "url": "https://www.fcporto.pt/pt/noticias/20261222-pt-bilhetes-a-venda-para-o-fc-porto-rio-ave"
+    },
+    "20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira": {
+      "excluded": false,
+      "id": "20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira",
+      "status": "on_sale",
+      "subcategory": "FC Porto",
+      "title": "FC Porto - Notícias - Taça da Liga: bilhetes à venda a partir de terça-feira — FC Porto-Benfica joga-se dia 5 de janeiro às 20h15 em Leiria",
+      "url": "https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira"
     }
   },
   "press": {
@@ -1043,6 +1051,13 @@
       "source": "Record",
       "title": "Sporting coloca à venda bilhetes para visita a Barcelona - Record"
     },
+    "3ff83df76bcd73b5": {
+      "id": "3ff83df76bcd73b5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYTJsV1lCS1ptWHdRYmhOYUJBeGFhaFI3a3FTVUx0ZWNsclhUZVJ5RWxmZTF5Uzd6MTlwa3UtQmJrNzI0ODdtZlU5TGlYNHFTSFJsV0c0Q3RMamRWSnBwNzFGVjhPSklhNjd0ekFCX2R6TzRJSTlDaTk2Wi15WFJTc2hZTlpKR05WaGJIMVRYRnVlalZ2MmE2QnhnVnNYWWk2MEE?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 01:00:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Taça da Liga: bilhetes à venda a partir de terça-feira - FC Porto"
+    },
     "41051ca93a26a6e5": {
       "id": "41051ca93a26a6e5",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVnk0Q2hfTVlmZHRYanYxRFdTZUxUYWNVWHJmdko4TVlHZjRkVF9MTUpEWEt1ZERZVWpGYUFFRXFxS0pWMWVISDAzZ3B0UVZGbkl3bkN5eVFkb0RSd1plLUs0TWgtYUV0U1pvNnpjbjJkc2l6UjY0X0ptNTNzMFpicGl6dDNMaTV0d1FCOHNsQ19xNWFQVzg3R2dnWWZOREwtSFlZWURwWTlXcE9GRjB4emZVY1A1dFNwbXBnbGFqc3Y?oc=5",
@@ -1112,6 +1127,13 @@
       "pubDate": "Thu, 05 Nov 2026 09:07:00 GMT",
       "source": "FC Porto",
       "title": "Notícias - Bilhetes esgotados para Guimarães - FC Porto"
+    },
+    "4b6a5c40cb206ae1": {
+      "id": "4b6a5c40cb206ae1",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNGVEZVZjZzEtZXVCbldjZFJhbTFhWDlBMEg5bk5Kd05rZVM4NXNWWDN2V1BVV05sQmg4elZlZGZUMFU3a2FJZmhzT25Zci11Q29UZ1pYN0ZrTGFnam85WkdNcmtxWnZxT1lIT1NmMkpleTRmNm5XUDRFVTIyOW8tcUlDa3MyUF9NZ29IckJkNTlYek5tTWQwTlo2WDdtUWZNV1htNXJlT2tHMjd1aU5fWWFMd00tSXA3NFBCLXU4SGVlbFNIeXlIY01LVGdUS2M?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 11:05:03 GMT",
+      "source": "Sou Portista",
+      "title": "Bilhetes para a meia-final da Taça da Liga entre FC Porto e Benfica à venda na terça-feira - Sou Portista"
     },
     "4b900510a787fff4": {
       "id": "4b900510a787fff4",
@@ -1630,6 +1652,13 @@
       "pubDate": "Fri, 18 Dec 2026 04:18:00 GMT",
       "source": "FC Porto",
       "title": "Notícias - Bilhetes esgotados para Famalicão - FC Porto"
+    },
+    "8696a343400c40ca": {
+      "id": "8696a343400c40ca",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVAwRnNqdm5LU3ZMWlBLYmoxUUtFT1hBY2pJbFAwYzBQcEVsN0EzcXR5X3pSUlFZTVRfbUJOcjlWaG1MN3R4bnVwS3kzRUVUTkZoMTNadVFFbVVlZ19sVTQtbkV1UzUzcERTdm4tMmNmSmZua1YwVGttSmFPNHZNNzBieU1xNTBtWGlCdmtZY2o5TmZvczdqVU83UVpocExNSlE?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 14:00:00 GMT",
+      "source": "Jornal de Leiria",
+      "title": "Bilhetes para as meias-finais da Taça da Liga já estão disponíveis - Jornal de Leiria"
     },
     "876859d1b52aeeb2": {
       "id": "876859d1b52aeeb2",

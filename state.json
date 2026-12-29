@@ -630,6 +630,22 @@
       "subcategory": "Voleibol",
       "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto-CD Fiães — 14.ª jornada da Liga feminina de voleibol disputa-se às 18h00 de domingo no Dragão Arena",
       "url": "https://www.fcporto.pt/pt/noticias/20261228-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-cd-fiaes"
+    },
+    "20261229-pt-bilhetes-esgotados-para-a-meia-final-da-taca-da-liga": {
+      "excluded": false,
+      "id": "20261229-pt-bilhetes-esgotados-para-a-meia-final-da-taca-da-liga",
+      "status": "on_sale",
+      "subcategory": "FC Porto",
+      "title": "FC Porto - Notícias - Bilhetes esgotados para a meia-final da Taça da Liga — FC Porto-Benfica joga-se dia 5 de janeiro às 20h15 em Leiria",
+      "url": "https://www.fcporto.pt/pt/noticias/20261229-pt-bilhetes-esgotados-para-a-meia-final-da-taca-da-liga"
+    },
+    "20261229-pt-novos-bilhetes-disponiveis-para-o-fc-porto-sk-slavia-praha": {
+      "excluded": false,
+      "id": "20261229-pt-novos-bilhetes-disponiveis-para-o-fc-porto-sk-slavia-praha",
+      "status": "on_sale",
+      "subcategory": "FC Porto",
+      "title": "FC Porto - Notícias - Novos bilhetes disponíveis para o FC Porto-SK Slavia Praha — 7.ª jornada da Liga dos Campeões joga-se dia 19 de janeiro no Estádio do Dragão",
+      "url": "https://www.fcporto.pt/pt/noticias/20261229-pt-novos-bilhetes-disponiveis-para-o-fc-porto-sk-slavia-praha"
     }
   },
   "press": {
@@ -871,6 +887,13 @@
       "source": "FC Porto",
       "title": "Notícias - Informação sobre os bilhetes para o FC Porto B-Sporting B - FC Porto"
     },
+    "23b85c4ac2df8dc1": {
+      "id": "23b85c4ac2df8dc1",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXpuOGNMc0lmN3hFS0xvMy1URVdHRWZNRnhaVXZqQ0ZLZDVMbWU1QlZsbzZlc29GTm02Y3VGQkhUY3NiRFBwV3Jka2lnMmdZSXNmZ05hNVZqMnNlU29MSXlCOXpfZnpUOWFOVHhmMDdVaVFTWWJDOWpsZE44Yl92MHA4aURudnY2NFlYTHhHSjJ4NVg3U1ZBaWRCSHNMZHBIRnFCRnEydnE?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 09:30:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Novos bilhetes disponíveis para o FC Porto-SK Slavia Praha - FC Porto"
+    },
     "24d8df5544e1bd5a": {
       "id": "24d8df5544e1bd5a",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2l1Y2l5dnlybTYtUlM0U0o5bUtyV0xkR2t3b3Y2ZGtuR0g0cjJfN1hZWTJnQmowY3VYdm5IZGV3YVRMbmo0TDBnQU9qa3lpNjVZaHdCTzByTzZaRkg3S0x4MU1FWDJNZUF3OG5vTU55RGNxZUVKM1JibUtVbE81aXRTYng0QWZpN0dKampiV3lDdUVGaTRJeGJFZGo0bHFj?oc=5",
@@ -961,6 +984,13 @@
       "pubDate": "Fri, 18 Sep 2026 07:00:00 GMT",
       "source": "FC Porto",
       "title": "Notícias - Bilhetes à venda para o FC Porto-Académico - FC Porto"
+    },
+    "31901241c443b5d6": {
+      "id": "31901241c443b5d6",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWDJQOFJMLU1ya0o0dzZVUWVVRE13ak1SMWFxZjZtQThoT1R6d3JsSFA2YU9XOVhQYVNkeHlDN29vbjU5VUJYc05WZzFzb3VsT0lHV3h5VEZPUVp3bng1WS1YTDNpcE5PandVQTZBNzFLZVJSUXpPMUU3LUEzZVZrNUVJZ0pyZWlURHpBZDhaQzdLdmtFMk9IWk9vcDZhemFKSGJBODNEaG1acXYyR3hTX2dXSl81eUJhWFUzbVdWNHVCMi1wQ29rUEtLeXFjMlkwUEVheEdhZkc0VUwwcXIxaEFwamdfTmd4SkxXd2VZUdIB6gFBVV95cUxOVGE0SndPRlpXcXBUTkw0b1R1bWd2WXVRekI2VmpVeVE1VzBOeHd4azlhMHR4RGw4dlN6b2JWYnVpcjNzZnRucjRQWTctRkd6bUlLYXpuRXVsaDluVkNuaWxiS0lEblNBMTZhMV9JMHM5d1k5d0RqNHF3MEZRVzROdlNuUG96eGdhenZnWjNManNiUTQ0YlJqbDJkQXdWdlpDVDB0X2QwOW8tSUdtbjctM1FpZmJ1dUhtT3JTVi1pbFFkbm5ZU3J0S05JRnNJazBtei1rREJQeVdNOTFQVDhrajdxenp4aWM3eGc?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 17:13:38 GMT",
+      "source": "Record",
+      "title": "FC Porto já vendeu todos os bilhetes para o clássico com o Benfica na Allianz Cup - Record"
     },
     "31f8421438607dd2": {
       "id": "31f8421438607dd2",
@@ -1087,6 +1117,13 @@
       "pubDate": "Mon, 28 Dec 2026 18:38:00 GMT",
       "source": "Record",
       "title": "Onda verde na Champions: Sporting anuncia bilhetes esgotados para a receção ao Barcelona - Record"
+    },
+    "3de39a682bc42ac1": {
+      "id": "3de39a682bc42ac1",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc2pPS3ZZanhlNV8tT3lwSXZ6T3hCRThSc0lEZUNiNWt3UmNWUmVFNFkzNjFHYnkySkRHd3BJdHREU1NsTGpWeFI0YjZ2Q1poZFhpNW9pdF9RT0syUlY3ZUlSdjZteUVsTE1WV2p1WTZjZzdlY2d3Ul92MF9JRXZyM1RCdzJPVGk3eVhFajg5aDlJbE5jVkNqQmo2WVlnMjZuRm9kS3NQNUtwNUdKX1lCcjJwVkdmaV9xV1BDdm9BYlE2aEhpaEkwZQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 15:56:00 GMT",
+      "source": "SAPO Mag",
+      "title": "FC Porto já vendeu todos os bilhetes para o clássico com o Benfica na Allianz Cup - SAPO Mag"
     },
     "3ef414634caee764": {
       "id": "3ef414634caee764",
@@ -1241,6 +1278,13 @@
       "pubDate": "Mon, 07 Dec 2026 15:36:03 GMT",
       "source": "Record",
       "title": "Gil Vicente já colocou os bilhetes à venda para a receção ao Sporting - Record"
+    },
+    "4ee63a00bdff1d1f": {
+      "id": "4ee63a00bdff1d1f",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONVpKZFN1TVlGa1dEaXJqUTJCSFB4Y1owN2htSmx2U2tNb1piSDQyUk9kN0xka2RYbjJ0NlVycDZaNEZfNV82b1hrRi1ITFd1N2FsYXlZUkJXM0doZjgyY2ZQbmNrajBpaURpTEFNUnhHU2wtZFppZnZjTDAxc0hCUGtNTFl0T2lmRHkxeDlGQVVraDdPel9aTHZDN1FNcXFLanpKZDY1c1FaMGFhNERYNjB3aFJZUHVpVl8wVDdfOXZhU2ND?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 16:57:00 GMT",
+      "source": "A Bola",
+      "title": "Foi uma questão de horas: sócios do FC Porto esgotam bilhetes para o clássico - A Bola"
     },
     "4ee9804e814b8cef": {
       "id": "4ee9804e814b8cef",
@@ -1522,6 +1566,13 @@
       "source": "SAPO",
       "title": "FC Porto esgotada bilhetes para o jogo em casa do V. Guimarães - SAPO"
     },
+    "73775e98d1ccd807": {
+      "id": "73775e98d1ccd807",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXIxUkFNRkgyYXFobllUZ25oOTdVQUVnQ2xlSTM4Q2w0SzBaNkJGUE5xdmhLQU51TlhfdlBNNmR4Yjh3ZldKeTFOS2FvYnJmV2RsLXV0dFdxR3dhalR0V1VGYi01OHBPV29qSDBuSFVCTFM2UUNrNDl1b3g3eVlTaWNhcw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 13:02:07 GMT",
+      "source": "Golo FM",
+      "title": "FC Porto com bilhetes para clássico da Taça da Liga - Golo FM"
+    },
     "7426e67ec95768a6": {
       "id": "7426e67ec95768a6",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUGtOeFlvcXlGUm5ON3hlYlk4QUZHRG53WFNVZjdTV2loWk9OMHpTTmZ0ZVo1X2dFUGFpTlJWUG1HU0J1cjJJVlFrNF94T0lka0Jia1BVZ1BQZTRsVVh0R0s5czU0RmNhMVN4ZWd0TnJ1dXc1Q3gyNVRqM2tyb3h3TlRaV2thNDZneGRmNnNnTmgtYlN4a0UtLUVTWTFvVzgxNFoxOTV4U3VWVVNiM0R6aGltT0dqdw?oc=5",
@@ -1640,6 +1691,13 @@
       "pubDate": "Wed, 28 Oct 2026 19:31:57 GMT",
       "source": "Record",
       "title": "Académica esgota bilhetes para deslocação a Vizela - Record"
+    },
+    "7f8199878394a384": {
+      "id": "7f8199878394a384",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmxYZWZJQ2hPNEhJcFlJNHJ0UDMycGFmSnNQLVRqRlQxYXVoZi1nZnhSeEx0SVlQd0hXMlRqMlJNZEd4dTdCRVVETHcxdWdPaW8tOXZGS2hGQWRsNzljajRvZk15Mmltc3lEa00zSTg2Y1JoZWlmMjljY241ME12aVBvTWRuSklDSmIxbXZrbzVwWWI5ZjAyUEZ2U0hiSVZDLWtScjYySzVFdk91b3IxOA?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 18:53:32 GMT",
+      "source": "Sou Portista",
+      "title": "UEFA liberta lote de 600 bilhetes para a receção ao SK Slavia Praha - Sou Portista"
     },
     "7fce184d42db5c8e": {
       "id": "7fce184d42db5c8e",
@@ -1994,7 +2052,7 @@
     "aa6597ea2e2cc83b": {
       "id": "aa6597ea2e2cc83b",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2Zkb2lzb1JpY01kLU5HWVl3eERUZmxFbFNJXzA1UGIzTXZKcVpXMXJYWjRiUm1vWEZzc29rLVZMaEJDSVI1X1pXMzZ0RDFmUTNlaTJWVUJLOGIwQzJ4dy1kbkJZeVVHa2VvLVB2N3hvaDAtSmhrRmpTVWFHcndIN1hONExEU3RCc0d0a1kxZ1psT0hha1hvNksyZnFCZUw5WVdvNWxfekdKcDFHbWZtc0pSb0ZUdGN1V1J2bzBXYmc?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 21:28:11 GMT",
+      "pubDate": "Mon, 28 Dec 2026 21:00:20 GMT",
       "source": "Maisfutebol",
       "title": "Clássico na Taça da Liga: FC Porto coloca bilhetes à venda esta terça-feira - Maisfutebol"
     },
@@ -2004,6 +2062,13 @@
       "pubDate": "Mon, 07 Dec 2026 02:44:00 GMT",
       "source": "FC Porto",
       "title": "Notícias - Informação sobre os bilhetes para o FC Porto-AA São Mamede - FC Porto"
+    },
+    "ad68c7ab1f9fb5ae": {
+      "id": "ad68c7ab1f9fb5ae",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTlR0YnZvVDZBaWUtYVVhcUo5djlRdWpBR0dVWUFMeGlkTm5vMVB4cFJZdERGdFhBTkNjRzBxQUZaZ0ZvZURIZ3M0dDV6aUhJeE9xR1M2dl9JSWozU2ViVzcxVTBDWG1MOG85cGxLQVIzamV2VnM0ak5MM0tHeExkVmRpajJnYm1IOVFMLXJoWFl6QkRGa2pwd3NoVXNKeHlsY29xUHRDRmFlcmNkbWFuZlhIRDdPT1Z3bW9FRQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 16:43:24 GMT",
+      "source": "Sou Portista",
+      "title": "FC Porto esgota bilhetes para a meia-final da Taça da Liga frente ao Benfica - Sou Portista"
     },
     "ad8fee6dc763fd18": {
       "id": "ad8fee6dc763fd18",
@@ -2053,6 +2118,13 @@
       "pubDate": "Fri, 30 Oct 2026 09:00:00 GMT",
       "source": "FC Porto",
       "title": "Notícias - Informação sobre os bilhetes para o FC Porto-Club Joventut Badalona - FC Porto"
+    },
+    "ba5750105324500c": {
+      "id": "ba5750105324500c",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdU1QWWV5LXZNb2gybG1wY0E2SkNjY2tzSktzemtpRF8xRDE4SUNhRDVDZXV4OWlnRGtkVlp0WkhxRTd2ZUI1VVVPZEc4S0FGT19JTzdVTEFNaG1JVWNtWkFuOVJqX2xSUkVxMzlJYTIwX09hSDE4aFRXYklOMFdFT0hHb0Z2RzV5WmZRQXF3Um9Ib2I1YlowWkhodTMya01q?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 07:33:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Bilhetes esgotados para a meia-final da Taça da Liga - FC Porto"
     },
     "baf12f375848e4e1": {
       "id": "baf12f375848e4e1",
@@ -2116,6 +2188,13 @@
       "pubDate": "Sat, 28 Nov 2026 15:11:37 GMT",
       "source": "Record",
       "title": "Sporting esgota bilhetes para o jogo com a Roma - Record"
+    },
+    "c50e5ab0a585ffb9": {
+      "id": "c50e5ab0a585ffb9",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXdwTlVMR2dCY0ZLaVdSY0o2aEUtZDEwWGVqMzgwZ2g5UWFNek1RcEpFQ3JSX3lmSm9mZkFzb01lOGZqQ2Nidi1qbkM3OHhJMzQ0ZEZQUG9sVjBKYTNuaS1LTEFxc1JEVUdoQU1hZGI4cGlEaUlpVXpMV3pRbTMxTk5YejdsX3JVc1g5cHViWHIwWDh2YlU4Y2d1SXA?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 17:20:00 GMT",
+      "source": "O Jogo",
+      "title": "Bilhetes para o Gil Vicente-Braga desde cinco euros - O Jogo"
     },
     "c688e5634bf70caf": {
       "id": "c688e5634bf70caf",
@@ -2341,6 +2420,13 @@
       "source": "FC Porto",
       "title": "Notícias - Informação sobre os bilhetes para o FC Porto-Baskets Bonn - FC Porto"
     },
+    "e09c5cbc4468e23a": {
+      "id": "e09c5cbc4468e23a",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeDd5V1dXNFZ2aFNrN3JNeTRaamt5b1p2ek95bk4zVXZpRmp5S2NjdEpmTkJ0WlRUczJEQkYxZmhzRmFXOTJsNHROdlh3N3dhTTJMVzZHOWdyay1tTVJkWnNBbFVZS01wMUY5MmUxRF9NblhJTkJvSUpjazU0Wi15QW1XRy1WV095ZXowY3FSSEZqMVY4N2pxVXFXbVJrUTNWUmdaR0MzcUR5b2p4NGpsb2JQa29HcXlqUVBB?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 17:10:20 GMT",
+      "source": "CNN Portugal",
+      "title": "Taça da Liga: FC Porto anuncia bilhetes esgotados para o Benfica - CNN Portugal"
+    },
     "e0f0b0b04729b1b9": {
       "id": "e0f0b0b04729b1b9",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRVAxMVFCb3NwNmQwNmpENFpNZVJjdHFYYml1UTdBRlM0TXNJX1BKcVlEWXp1NWF3eHJpWFpEQ3I3djg5bGk0QXNsYVNOaTdoSGVlVDVROVRYZTNvUWppR3RROS1TRXZmMHdtd1Q2VlBNaFRyNjBoY2ZHcmhHMWN4Mk1iMmhJN0tSUko0V0s2TmZmeV9sMVlMU3FsbWdCbnFqWUpsa09XRXllVnZ5?oc=5",
@@ -2557,6 +2643,13 @@
       "pubDate": "Fri, 13 Nov 2026 19:50:23 GMT",
       "source": "Record",
       "title": "Bilhetes do Sp. Braga para o dérbi com o V. Guimarães esgotam num dia - Record"
+    },
+    "f8049a264a910066": {
+      "id": "f8049a264a910066",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTDBrYXRsZDJUNTVqY0dpd0t5ZjdiNGswRUFCQUtoQUQ5S0V2My12bFY0QllnRW1vNkZkWF9WYlBQOUR4VDJOT29zQThwdXJoVERhWUFvbnZNbUpmZG9RWHRGYWtSNERsWEVuV2hTTHUxQVpvdklyWXBaeFVJc2ZKaDBBcmVLbERNMEFYQ2FkQUFqVWh5eHQwV2I0TkYyWHhvOG5fbW02QlNOR3ZGYk1yX2hhZHkyZzlILVB6bkcxYlpBRW1FeHV2emVVRQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 17:13:00 GMT",
+      "source": "O Jogo",
+      "title": "Bilhetes colocados à venda pelo FC Porto para o clássico com o Benfica estão esgotados - O Jogo"
     },
     "fa7de6afe9d86784": {
       "id": "fa7de6afe9d86784",

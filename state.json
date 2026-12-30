@@ -646,6 +646,30 @@
       "subcategory": "FC Porto",
       "title": "FC Porto - Notícias - Novos bilhetes disponíveis para o FC Porto-SK Slavia Praha — 7.ª jornada da Liga dos Campeões joga-se dia 19 de janeiro no Estádio do Dragão",
       "url": "https://www.fcporto.pt/pt/noticias/20261229-pt-novos-bilhetes-disponiveis-para-o-fc-porto-sk-slavia-praha"
+    },
+    "20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-b-benfica-b": {
+      "excluded": true,
+      "id": "20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-b-benfica-b",
+      "status": "on_sale",
+      "subcategory": "FC Porto B",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto B-Benfica B — Jogo da 17.ª jornada da Segunda Liga disputa-se a 9 de janeiro (11h00), no CTFD Jorge Costa",
+      "url": "https://www.fcporto.pt/pt/noticias/20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-b-benfica-b"
+    },
+    "20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-sporting": {
+      "excluded": true,
+      "id": "20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-sporting",
+      "status": "on_sale",
+      "subcategory": "FC Porto",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto-Sporting — 3.ª jornada do Champions de hóquei está agendada para 7 de janeiro às 20h00 no Dragão Arena",
+      "url": "https://www.fcporto.pt/pt/noticias/20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-sporting"
+    },
+    "20261230-pt-informacoes-sobre-os-bilhetes-para-a-meia-final-da-taca-da-liga": {
+      "excluded": false,
+      "id": "20261230-pt-informacoes-sobre-os-bilhetes-para-a-meia-final-da-taca-da-liga",
+      "status": "on_sale",
+      "subcategory": "FC Porto",
+      "title": "FC Porto - Notícias - Informações sobre os bilhetes para a meia-final da Taça da Liga — FC Porto-Benfica joga-se terça-feira às 20h15 em Leiria",
+      "url": "https://www.fcporto.pt/pt/noticias/20261230-pt-informacoes-sobre-os-bilhetes-para-a-meia-final-da-taca-da-liga"
     }
   },
   "press": {
@@ -767,6 +791,13 @@
       "pubDate": "Wed, 04 Nov 2026 15:17:00 GMT",
       "source": "SAPO",
       "title": "FC Porto: bilhetes para Guimarães à venda esta quinta-feira - SAPO"
+    },
+    "11eee8398a33dc53": {
+      "id": "11eee8398a33dc53",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWHZIeHJNN0lHSWlXdWRrY2Y2cVNrdDRXdGczVGlkSmVQRnlEQWU2ZHYyblZWT2hhT2RYV0F6N29ybks3NXFvOTdRZ2NxQW1ZYm5oeldJTFpXRGhqR3ZNOHQyOXZnTklpTXd4Q0tJVGRFYl85UTN4cnhRemFuYUxIeFlUcF9aV3lLSW51WWdqNWFUOHE1MXVXTEp1bVB1TTN4OUE?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 04:03:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informação sobre os bilhetes para o FC Porto-Sporting - FC Porto"
     },
     "139cd0e7060e41b5": {
       "id": "139cd0e7060e41b5",
@@ -900,6 +931,13 @@
       "pubDate": "Fri, 06 Nov 2026 07:52:00 GMT",
       "source": "FC Porto",
       "title": "Notícias - Informação sobre os bilhetes para o FC Porto-Benfica - FC Porto"
+    },
+    "26a290bc5c84cb60": {
+      "id": "26a290bc5c84cb60",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc3prejloVmNFV2tQQVZPUGsxWXJ4cnYxRlViOWJaS0RWQVdmaVV4Tk1KSXNMSlpneERLbG9uTmVfa0xzZTNUc3pVWkFRWmhRdEVCWDdERG1CTUJNb1RwYzBfYUtmRVBDcUxfMkRfVFVfR3d3SHdzQnBGUWhxYUhfNWhaWmg4SjY1VmlGQTgyU1NPNDU3cVVYUkw4b2NLS2l4cXh2a05QcnlVRGVJYTl1NW54REdCbk1f?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 15:06:56 GMT",
+      "source": "Sou Portista",
+      "title": "Bilhetes para o FC Porto B-Benfica B disponíveis a três euros para sócios - Sou Portista"
     },
     "27657428c9b36077": {
       "id": "27657428c9b36077",
@@ -1348,6 +1386,20 @@
       "pubDate": "Thu, 05 Nov 2026 19:33:09 GMT",
       "source": "Sou Portista",
       "title": "Feyenoord-FC Porto: últimos 250 bilhetes à venda esta sexta-feira - Sou Portista"
+    },
+    "5411ee060c42a2ee": {
+      "id": "5411ee060c42a2ee",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRzBNcU9mUFllSTJUd2JLaTl4QmxqRmZOX0hwNVZHSHI3ZTQ1UXFzaTYtb2NkRndTOXRYdkwwN3VVR0g4TFB4bmxxSkwtLWlQRVpNek4yS2FybjROd2hqTUVMRGNPdkdBZHZRT0Z4Q3NXemYxY1c4Y0pLV0NRcEh4Qk9zUnQwNU9sTFpRQ0lzSF91di1UdmEycWRjQ0t4ZEZKeThtMXRqSVhjQUR4cXJF?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 06:00:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informações sobre os bilhetes para a meia-final da Taça da Liga - FC Porto"
+    },
+    "54a2d70119a5cc97": {
+      "id": "54a2d70119a5cc97",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS3d0d2xwTUhiMzF4M3FBN0ctRlltdDJJYlhWUHhYaUNERzU2Wk0wbXQ0bFFncGVTYjBTSC1MeS15Z0NvV1VhVGxMRWo1NUpTNXgyZk90M3BLakpOVkVacmtBMzNLM0pLTEZ1T1ZjaExxWVBkMTJrQTl2VjVGSlBXajhfdE9objgwaFE0MV8wSkZ0SlNfVGhxeHpPYUE4UWlRc21CRmpEeWR6YzUtT0hreUFvTkQ1QU5HbDRTNjRBakVFd3hBZU84X0pvT1BJYTk2M0E?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 14:06:58 GMT",
+      "source": "Sou Portista",
+      "title": "Bilhetes para o FC Porto-Sporting da Liga dos Campeões de hóquei já estão à venda - Sou Portista"
     },
     "583505f6a8983865": {
       "id": "583505f6a8983865",
@@ -2028,6 +2080,13 @@
       "source": "O Jogo",
       "title": "Sporting: bilhetes para a receção ao LASK Linz já disponíveis - O Jogo"
     },
+    "a710e87d505445a7": {
+      "id": "a710e87d505445a7",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPanVxVGNBSkM5bjlqTEJ4R1RGQmhzZVlUTmNza0NHSDFXWFBmeFFmbGlqMG9CdE5sWlFaakZ5Z2lJNXM3eUxHWG5LOG8xcHVTczg0OU4ydHUyVC1jb0Zaaml4VkZUT0VibmJIaFE0S2hvYnduNW5RaWFKclJQTTVqMWl6aURNY0JpSko2Ung2VW01cDlUaGdHTjN6U3A3b216LWFld2xB?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 05:07:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informação sobre os bilhetes para o FC Porto B-Benfica B - FC Porto"
+    },
     "a871bd629dcbeaad": {
       "id": "a871bd629dcbeaad",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRk1TSWdFSlF3ZDFybnF0RUNqTk1sSGRyMy1RQ0p3UW45VnZfWllUUzBHUWp2UjdVUjVhOFZLT1ZaaUROSkg2bXh5YmJ1dGY0OGpYUm9DWktHQVFoQXNxa01uZ1BXYnl0M0x5YmtHb251T0lPdlFZSnBOMDF3MldBSTdXQWF2UjRvQUstendQaC1JaGx1UjBfaEs1TmdpcmdYM050aEo5UDNTVDV1MHVrOC1zWExnb2NiblRYbFhfQUU4TGc?oc=5",
@@ -2643,6 +2702,13 @@
       "pubDate": "Fri, 13 Nov 2026 19:50:23 GMT",
       "source": "Record",
       "title": "Bilhetes do Sp. Braga para o dérbi com o V. Guimarães esgotam num dia - Record"
+    },
+    "f691574fa9ff70bd": {
+      "id": "f691574fa9ff70bd",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObUEzNWE5RlJCU3N0UFlIb00zc1JfMGFHYk1vX3R5d3VrTWJHczg2RFNzMmtsUGMyV19iQ2tEa0xjMzZpSFRTRzE0ZzlENi1ZcldUS0N6U1l2dWMxdS03Umo4VTZuVmF5dDdWVFJYdWhrOWt5OGZ0bDZqemcydUJZa0N1SXhZOEtiSzUtZ3dPU0J1RUpudF9JbEJ4eks4TjdxNkliUHN1TjhZOFNVN3hzbEVoUkpSRnotWFNyNUtsclc5d19UMFNvTXZBWW9ZNkpmcFg0?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 10:45:00 GMT",
+      "source": "Site Oficial do Sport Lisboa e Benfica",
+      "title": "Benfica-FC Porto: venda de bilhetes - Site Oficial do Sport Lisboa e Benfica"
     },
     "f8049a264a910066": {
       "id": "f8049a264a910066",

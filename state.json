@@ -655,6 +655,14 @@
       "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto B-Benfica B — Jogo da 17.ª jornada da Segunda Liga disputa-se a 9 de janeiro (11h00), no CTFD Jorge Costa",
       "url": "https://www.fcporto.pt/pt/noticias/20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-b-benfica-b"
     },
+    "20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-boavista-fc": {
+      "excluded": true,
+      "id": "20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-boavista-fc",
+      "status": "on_sale",
+      "subcategory": "Futsal",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto-Boavista FC — 15.ª jornada da Terceira Divisão de futsal disputa-se dia 10 de janeiro às 15h00 no Dragão Arena",
+      "url": "https://www.fcporto.pt/pt/noticias/20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-boavista-fc"
+    },
     "20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-sporting": {
       "excluded": true,
       "id": "20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-sporting",
@@ -662,6 +670,14 @@
       "subcategory": "FC Porto",
       "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto-Sporting — 3.ª jornada do Champions de hóquei está agendada para 7 de janeiro às 20h00 no Dragão Arena",
       "url": "https://www.fcporto.pt/pt/noticias/20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-sporting"
+    },
+    "20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-ud-oliveirense": {
+      "excluded": true,
+      "id": "20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-ud-oliveirense",
+      "status": "on_sale",
+      "subcategory": "Hóquei em Patins",
+      "title": "FC Porto - Notícias - Informação sobre os bilhetes para o FC Porto-UD Oliveirense — 8.ª jornada do Nacional de hóquei está agendada para 10 de janeiro às 18h30 no Dragão Arena",
+      "url": "https://www.fcporto.pt/pt/noticias/20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-ud-oliveirense"
     },
     "20261230-pt-informacoes-sobre-os-bilhetes-para-a-meia-final-da-taca-da-liga": {
       "excluded": false,
@@ -673,13 +689,6 @@
     }
   },
   "press": {
-    "0016c975a21fce0f": {
-      "id": "0016c975a21fce0f",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnZtcW5weEJCS1k4TUxMMnVUbEZwd2xscVd5WXhFbl8yN01pVFM1TFZLUVVURGJ5dHBmYXQ2UzFqaXFtNGtGNlZ3ekYwWi1PbVQ3UnVURGlVWFFMLThDb0xWeHIwcXcyYmI5WmJxUWlSWllfblFMOVo0WGNIM1BzdEMzbi0yMDRIVHlVbFpSZXp0THRaazd2RnRnd2syeENnM29jQ0dsYTU?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 03:43:00 GMT",
-      "source": "FC Porto",
-      "title": "Notícias - Informação sobre os bilhetes para o Nun’Álvares B-FC Porto - FC Porto"
-    },
     "00ce1cf3ff127f0e": {
       "id": "00ce1cf3ff127f0e",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMC16Z3dvMzVQQnhzS29memNBTWtld014RFZBMWdid1dBQ3BjZmpZTF8zRkdTR0t4b3pIYWtZeEk2S2t4Y0l3RVF0alZjTDEtM0FMX3NUZU5uYldqUjBaRkpid2UxeHNUa1JYSUNJTElEQ2YxSFYzanZ1NUVBNkp1ZDA4UUVBTEdBdHhVVUZMZzNqZkVoQVZiUUFrRFlyRWtzbUxOSW9vWEZqTEpRcmlsZXZUS0drSlN4?oc=5",
@@ -763,6 +772,13 @@
       "pubDate": "Tue, 01 Dec 2026 17:26:04 GMT",
       "source": "Record",
       "title": "Sporting coloca à venda bilhetes para a receção ao Atlético na Taça de Portugal - Record"
+    },
+    "0cbe5676af38e3f1": {
+      "id": "0cbe5676af38e3f1",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQV1pWeWFjbmIzRUhyWmd3WVAwZXFSRFJQWXdsV3pNNS1TOHY2X2Z1QXpFNkVCZUx0N2ZYcUwtd1RITDEtTzJOLV83c0JRZ2hEdWMwMmFiOW5IYUdjVldCUWhGMGR2VjdLLXJobEluODZmTHNfbGk1cHpUUGt5ekpkbGZxMENkMFptWlozOG5ERWo4YmRHdnl6ZUp4RWtMd2Nod0NpZlhZQ1pqc0l1MGRNQWZyQVd2UXdaSDdfOHUwemtKdm9GQkFManBPMEF2M3lPcFZmZ1NYc2NXSGZLNlBHZGh0UkExaGFEbEtjMWxja2hYLW01RDFn0gHXAUFVX3lxTE80cjlHMEpfY3k3VXFlckN3elFjZWNETmNYak8za0V0Zl9OQm1RNFQ5ZTlmdGVZaXJ3em92aUVnam1ZY0tGMlJoM1M2UXZLTE9uZ1pMbWhIV3FCQWYxWDFUT0ZWZUw2dzFGZ2ZfWWNqbEp1c3ZHZWVla3hvQU9heDJ0ZmJ4bWZYUFpwYmR1TlF3Y1hqOG5QVUhRU3IwckU5ZVRSV0RBT0dKajJnOWhaYjdKeGdjWXBxRUFkdldFaG9RWUhaam5JUlNrOE5OU19LSDg2enRidnBn?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 20:21:44 GMT",
+      "source": "Record",
+      "title": "UEFA disponibilizou mais bilhetes para o jogo FC Porto-Slavia Praga - Record"
     },
     "0d06a72e7d2aabd6": {
       "id": "0d06a72e7d2aabd6",
@@ -1247,6 +1263,13 @@
       "source": "FC Porto",
       "title": "Notícias - Bilhetes para Leiria à venda online - FC Porto"
     },
+    "482e8f739a3f0366": {
+      "id": "482e8f739a3f0366",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXdUamhfNHVBWERQaEptX0VmTXNjOGl4YWJmaGFTdVNEX3VBUzFjMDNsWG5kNUdUYmo1VV9kaFZrWEx6OGZPYVA3Y2RNbWwxOVdOd3Rmdld0Ulo2ZWNNdmR5QUFSVm9vNWg2SXRZY29zeUtfX0hfaXZ3TXdyNW51bGN4Q2dUZXl5U0FaQkRoX01jZDB5SlpKZ0FSTE9BTy11YWh5WF9fdUowZEctd1R1NEZxcmVlZw?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 19:18:00 GMT",
+      "source": "SAPO Mag",
+      "title": "UEFA disponibilizou mais bilhetes para o jogo FC Porto-Slavia Praga - SAPO Mag"
+    },
     "48c283f54a70ac0d": {
       "id": "48c283f54a70ac0d",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQclpkZjNvSEcxYUlEX01XTWNaODNJZ3hIZUM1TTk4dFFzZFl3QzQzWFNCTVFwUkFIOHZmeVZHOWdpY0RXdTZuUTB1SUNfRHZtc0c1NHc5VFRiRFhxcG9JcmRUWV9CZkIydXBjYWszRmhadUtWeWNmdTJ0Q2tWd2kwX3ZpTmFYbEdqSUktQUpOdExBcW1tTHliZ2FKQUtQT1Q2b0YtSjRfSE4ycWFSYXc?oc=5",
@@ -1709,6 +1732,13 @@
       "source": "Record",
       "title": "Nacional vai ter uma boa casa: venda de bilhetes para receção ao Benfica decorre a bom ritmo - Record"
     },
+    "7c38fb75b0dcaab0": {
+      "id": "7c38fb75b0dcaab0",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYUZRUUtpd1BES19ra2FyODF2WWNCcjJZSHZWRTVBSkQ1WXRwSkhRTXRzMjZXTFBxbHY5cTJIM1lmVldlNnJmaS1OQ2lyQnhYR1lpcmZYbVFBTG9nbzcyRnpNYlVpeUdvSTkzWDItN3QxOWlza2FuQkM2ekRBMzZhV0dPQTl1cF9mOFhRRGs2MWNCdzc2MU9LWDhhNVBBZlpNbXlKU1k3TUtXc0s1UE1jXzlXNHpKcjRDUmhvTkFhSDJ1Q0U?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 18:04:10 GMT",
+      "source": "Sou Portista",
+      "title": "Bilhetes à venda para o FC Porto-Boavista FC em futsal no Dragão Arena - Sou Portista"
+    },
     "7d14cbca7e61685b": {
       "id": "7d14cbca7e61685b",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOHpKLWh6T05ISUo5OEJhUXNhNHkyZTlzbXJwY0VsWDJHcjlGSGJWRG1HYVY0Q2wwVFJUN0FpRDRNWF9wZVNtNEdsTFc2cnJJb0VteW40NGtieVlzRDZPTENNWGZUOER5UXotbGVyalFDcjdxckFLT194Y3E3N25wbHpGTG9EbzNLQmZRd3hqdU5OMEFLbmc5eWxpTl8zbDdudEE?oc=5",
@@ -1946,6 +1976,13 @@
       "pubDate": "Mon, 23 Nov 2026 20:05:00 GMT",
       "source": "O Jogo",
       "title": "Sporting adia venda de bilhetes para o clássico com o FC Porto devido a problemas técnicos - O Jogo"
+    },
+    "93541fe14e9c99a6": {
+      "id": "93541fe14e9c99a6",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTjEyY2hLZEcySkFrZ0JLSmdwWjYtSTVwejJnakNBV2tqS194aGhnMkc5MVF4VFRXM1pZWk9KRmtwaERFb1JWalhvaFVHS1dkVllKMjFxUDNJbUhNN0hwVkZpOUJtX0xxWVEzWHRGSE9tY25Bcm1FaHhFdDhWdk1fU2QzbmVmdXppbnpBNGVMWk40T1d5QjN4M281MTB2NDgyTHJJeXFYTzU0QQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 09:31:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informação sobre os bilhetes para o FC Porto-UD Oliveirense - FC Porto"
     },
     "938825d07418c623": {
       "id": "938825d07418c623",

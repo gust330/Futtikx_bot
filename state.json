@@ -689,27 +689,6 @@
     }
   },
   "press": {
-    "00ce1cf3ff127f0e": {
-      "id": "00ce1cf3ff127f0e",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMC16Z3dvMzVQQnhzS29memNBTWtld014RFZBMWdid1dBQ3BjZmpZTF8zRkdTR0t4b3pIYWtZeEk2S2t4Y0l3RVF0alZjTDEtM0FMX3NUZU5uYldqUjBaRkpid2UxeHNUa1JYSUNJTElEQ2YxSFYzanZ1NUVBNkp1ZDA4UUVBTEdBdHhVVUZMZzNqZkVoQVZiUUFrRFlyRWtzbUxOSW9vWEZqTEpRcmlsZXZUS0drSlN4?oc=5",
-      "pubDate": "Mon, 09 Nov 2026 15:30:00 GMT",
-      "source": "SAPO",
-      "title": "FC Porto já colocou à venda os bilhetes para o jogo frente ao Paredes - SAPO"
-    },
-    "00ced8d78b056578": {
-      "id": "00ced8d78b056578",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZmVSbzVpQWR5R2RWQ1p3SjY3M1lNMmZHVW42Wkg3NmNMUkFvX18zN0xnQ3Rnc2I0b2FSSEVMU0NYQVJ3SWVtb2UtYVpJM3g0R2FRX29iaTFqRFNCSWd0bHF2azVLbWNYaXlhejBoSXJOLWk0WU1LSS1GaVVWa1FWeFVzOHdkVGRsUVVqc045V25kQ0NPeVNBaVpDV0tOemZLUnpsU2JaVGgxT1kzYjZLdnRUcGlhY2dYZEMwWHZwNWxpSDhlUkNvSHAwMG5xRmtmajdlOA?oc=5",
-      "pubDate": "Thu, 05 Nov 2026 20:20:26 GMT",
-      "source": "Record",
-      "title": "FC Porto esgota bilhetes para o jogo em casa do V. Guimarães - Record"
-    },
-    "014ba73ae612e00a": {
-      "id": "014ba73ae612e00a",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXdGYnhaTE5rWDlzTDIwYzdTX3YxSWxNU2xjazViS0dCMklGc09GZU1Xc1k3N2E4dF90ZDZvRkRJUTYtLWJTQXNFM21Ta1lSaU9hZU85N3FyWGdST09rSWhPdFdoM2xwRGJ5Y2FXb3dmUkd4M3NseGR2RWNYSDgzWEptSG5xMHp5MGhIMnd5ajNXLXBwVEpPRnRUZjdKYnM0UUVZU0E1NEhmem5kY1V6NEptclFBdEk?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 16:47:00 GMT",
-      "source": "O Jogo",
-      "title": "Euro Sub-21 na Sérvia: quanto custam os bilhetes para ver Portugal - O Jogo"
-    },
     "01f4103be66c7067": {
       "id": "01f4103be66c7067",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ3pGZEtQbklvQUNIUmc5dzM1RFRHMFV5WWl0RW9iaFpCMFVnSHpYUkNTRHItM1o2eHk1VEdjMkdTQmFEUW9jY045ZW5zSDZKSl9menN2MUdQOE1RdGp2UklBdVZRWWQwVXpEaGFvUUFoVkxVakJCWTlNNnV0dDFUekVDd2ZKQjhuaFpVSjlabXRMdVlKRFhNNWVxTzE5X2tJRU9EakxVWFdBWE85T0I5MkxNOEVneG5lU1pZ?oc=5",
@@ -1263,6 +1242,13 @@
       "source": "FC Porto",
       "title": "Notícias - Bilhetes para Leiria à venda online - FC Porto"
     },
+    "46e081fc54e01103": {
+      "id": "46e081fc54e01103",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVkdscnN3UG5aZElTT1VhRVotQzZkVUZMX2ZzVDQtLVhDVXRQZmc1WHRYNklHWElUOERHbWVBd0h3Zmg3N3RhazBGN2I3X2lybDF0MWxJWjNMR1lNcDJzR3NZYjFjUDB0OFNpbU1WcmZGNGkxSk8wb1AxRk5nVTBhMUZHcnhNMFJveUlzMVI2dVgyc3lNOXM0UDN6RWRTWjJTdkNqRFV3?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 08:47:00 GMT",
+      "source": "FC Porto",
+      "title": "Notícias - Informação sobre os bilhetes para o FC Porto-Boavista FC - FC Porto"
+    },
     "482e8f739a3f0366": {
       "id": "482e8f739a3f0366",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXdUamhfNHVBWERQaEptX0VmTXNjOGl4YWJmaGFTdVNEX3VBUzFjMDNsWG5kNUdUYmo1VV9kaFZrWEx6OGZPYVA3Y2RNbWwxOVdOd3Rmdld0Ulo2ZWNNdmR5QUFSVm9vNWg2SXRZY29zeUtfX0hfaXZ3TXdyNW51bGN4Q2dUZXl5U0FaQkRoX01jZDB5SlpKZ0FSTE9BTy11YWh5WF9fdUowZEctd1R1NEZxcmVlZw?oc=5",
@@ -1704,6 +1690,13 @@
       "source": "FC Porto",
       "title": "Notícias - Bilhetes para Guimarães à venda online - FC Porto"
     },
+    "77f39a3026d0f97e": {
+      "id": "77f39a3026d0f97e",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZGd1bkI0OXJ6WVV4X0xsTHZtREZpc0E0LUlGX0poTTlhTHhTalJ4aFc1ZHMteHFidDh2dEpVSm1QZm54X2VreFRPem0yNlZUUXQ0dGFkX0R3c0ZtMmRRXzdMeUZlUzJBWGhvbmN5amQ3RU5jNHhVLVZkWmN4UjVEbW9Ga0RyY1RUTnkzVmRnNTFpUnV6dmxodXIwOGNjcm1FX1RNTnpkNVBGekNhUlBuTzU4TXl3WE90Z2N2SVF5T2RMRExVdVBhOHBWVU5lbzVVa19kOGI5T3R4WDQ20gHXAUFVX3lxTE80cjlHMEpfY3k3VXFlckN3elFjZWNETmNYak8za0V0Zl9OQm1RNFQ5ZTlmdGVZaXJ3em92aUVnam1ZY0tGMlJoM1M2UXZLTE9uZ1pMbWhIV3FCQWYxWDFUT0ZWZUw2dzFGZ2ZfWWNqbEp1c3ZHZWVla3hvQU9heDJ0ZmJ4bWZYUFpwYmR1TlF3Y1hqOG5QVUhRU3IwckU5ZVRSV0RBT0dKajJnOWhaYjdKeGdjWXBxRUFkdldFaG9RWUhaam5JUlNrOE5OU19LSDg2enRidnBn?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 20:49:00 GMT",
+      "source": "Record",
+      "title": "UEFA disponibilizou mais bilhetes para o jogo FC Porto-Slavia Praga - Record"
+    },
     "780c22587e549116": {
       "id": "780c22587e549116",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEt4NzM5MUdGYnRkLUotQlpJTmFQbXp6dWtkQ2ZwaHI2Qi0tMTlvZWxMUHQ5VVZySnRwVHg3VHNBSHAxS1BSbE1DSXc3c0h0d2d0RmNHYnJtV2dEdFV0S28xVkt0LUdfRDJ3bDA3MEo2U0JKUW9ldGVBZGhtQXpoWlR3ZldKS1k0bDBQVG8xX0VTTlpmQTdDOWU2Z2hKNG8wLXdF?oc=5",
@@ -2053,6 +2046,13 @@
       "pubDate": "Tue, 17 Nov 2026 01:48:00 GMT",
       "source": "FC Porto",
       "title": "Notícias - Informação sobre os bilhetes para o ABC Braga-FC Porto - FC Porto"
+    },
+    "998148f60253236d": {
+      "id": "998148f60253236d",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOUp6aXB6dnFYdVRLVjdoRFVPajMyWENScjdwTTBhcTNKcG1YRXRqWUxXNVBEWjBfZmV6OGNZQVR5Z29yNUZuUFhXWnNfYVpzZ0ZyWXpGLWRvZjk4QkREZFJDLUl6Mm5PMzdjWnRzNnY0aG5RZFVONkMxNWJGRllVVjhGeWFSR0Nvd0piMkdoeWFaRVlSR0pzY0NTNWQ0cURnV1lWcWd1WFQ0STZJWWJtbE05YVZFRXBqRjM2LVZVUk0?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 15:06:49 GMT",
+      "source": "Sou Portista",
+      "title": "FC Porto divulga informações sobre bilhetes para a meia-final com o Benfica - Sou Portista"
     },
     "998fac813b6d0f64": {
       "id": "998fac813b6d0f64",
